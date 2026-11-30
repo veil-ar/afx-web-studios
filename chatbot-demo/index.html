@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quote assistant demo — Mersey Plastering Co (sample)</title>
+<meta name="description" content="A scripted quote-assistant demo for a trades website. Sample design.">
+<style>
+:root{--bg:#e6e1d8;--ink:#1c1a17;--mute:#57524a;--a:#c2410c;--p:#f0ece4;--line:#1c1a1730}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;display:grid;place-items:center;padding:1rem}
+.box{width:100%;max-width:26rem;background:var(--p);border:1px solid var(--line);display:flex;flex-direction:column;height:min(40rem,92vh)}
+header{padding:1rem 1.1rem;border-bottom:1px solid var(--line)}header b{display:block;font-size:1.05rem}header span{font-size:.8rem;color:var(--mute)}
+#log{flex:1;overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem}
+.m{max-width:85%;padding:.65rem .85rem;border:1px solid var(--line)}.bot{background:#fff9;align-self:flex-start}.me{background:var(--ink);color:var(--bg);align-self:flex-end}
+#opts{padding:.75rem 1rem 1rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.5rem}
+#opts button,#opts a{font:inherit;padding:.65rem .9rem;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;min-height:2.75rem;text-decoration:none;display:inline-flex;align-items:center}
+#opts button:hover{background:var(--ink);color:var(--bg)}#opts a.go{background:var(--a);border-color:var(--a);color:#fff;font-weight:700}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.note{font-size:.75rem;color:var(--mute);padding:0 1rem .75rem}
+</style></head><body>
+<div class="box"><header><b>Mersey Plastering Co</b><span>Quote assistant · sample demo</span></header>
+<div id="log" aria-live="polite"></div><div id="opts"></div>
+<p class="note">Scripted demo: no AI and no data is sent anywhere. A live version would answer free-text questions and save enquiries.</p></div>
+<script>
+const Q=[
+ {q:"Hi! I can help you get a quote. What do you need doing?",k:"job",o:["Skim over old plaster","Full re-plaster","Ceiling repair","Not sure"]},
+ {q:"How many rooms?",k:"rooms",o:["1","2-3","4+"]},
+ {q:"Which area are you in?",k:"area",o:["Liverpool","Wirral","Sefton / Knowsley","Elsewhere"]},
+ {q:"When would you like it done?",k:"when",o:["This month","Next 1-3 months","Just pricing"]}];
+const A={};let i=0;const L=document.getElementById("log"),O=document.getElementById("opts");
+function say(t,c){const d=document.createElement("div");d.className="m "+c;d.textContent=t;L.appendChild(d);L.scrollTop=L.scrollHeight}
+function ask(){O.replaceChildren();if(i>=Q.length)return done();say(Q[i].q,"bot");
+ Q[i].o.forEach(t=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=()=>{A[Q[i].k]=t;say(t,"me");i++;setTimeout(ask,250)};O.appendChild(b)})}
+function done(){const s=`Job: ${A.job}. Rooms: ${A.rooms}. Area: ${A.area}. Timing: ${A.when}.`;
+ say("Thanks! Here's what I'll pass on: "+s+" Send photos by WhatsApp or email and you'll get a fixed written price within 24 hours.","bot");
+ const a=document.createElement("a");a.className="go";a.textContent="Email this to the plasterer";a.href="mailto:hello@example.com?subject="+encodeURIComponent("Quote request")+"&body="+encodeURIComponent(s);O.appendChild(a);
+ const r=document.createElement("button");r.type="button";r.textContent="Start again";r.onclick=()=>{L.replaceChildren();i=0;ask()};O.appendChild(r)}
+ask();
+</script></body></html>

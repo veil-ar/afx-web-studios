@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iron Lane PT — Personal training, Liverpool (sample site)</title>
+<meta name="description" content="One-to-one and small-group personal training in Liverpool. Sample design.">
+<meta property="og:type" content="website"><meta property="og:title" content="Iron Lane PT — Personal training, Liverpool (sample site)"><meta property="og:description" content="One-to-one and small-group personal training in Liverpool. Sample design."><meta property="og:locale" content="en_GB">
+<style>
+:root{--bg:#0e0f0c;--p:#171914;--ink:#ecebe4;--mute:#a1a396;--a:#d7ff3a;--line:#2b2e26;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--disp:"Arial Narrow","Helvetica Neue",Impact,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.w{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;font:.85rem var(--mono);text-transform:uppercase;letter-spacing:.1em}
+nav b{font:900 1.3rem var(--disp);letter-spacing:.02em;color:var(--a)}
+h1{font:900 clamp(3.5rem,15vw,10.5rem)/.82 var(--disp);text-transform:uppercase;letter-spacing:-.03em;margin:3rem 0 1.5rem}
+h1 span{color:var(--a)}
+.lede{max-width:40ch;color:var(--mute);font-size:1.15rem}
+.btn{display:inline-block;background:var(--a);color:#0e0f0c;font:800 1rem var(--disp);text-transform:uppercase;letter-spacing:.06em;padding:1rem 1.6rem;text-decoration:none;margin:1.5rem .75rem 0 0;min-height:3rem}
+.btn.o{background:none;color:var(--ink);border:1px solid var(--ink)}
+.btn:hover{filter:brightness(.9)}
+section{padding:3.5rem 0;border-top:1px solid var(--line);margin-top:3rem}
+h2{font:.8rem/1 var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--mute);font-weight:400;margin:0 0 1.5rem}
+.goals{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.goals button{font:800 1rem var(--disp);text-transform:uppercase;letter-spacing:.05em;background:none;color:var(--ink);border:1px solid var(--line);padding:.8rem 1.2rem;cursor:pointer;min-height:3rem}
+.goals button[aria-pressed=true]{background:var(--a);color:#0e0f0c;border-color:var(--a)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:.4rem}
+.day{background:var(--p);border:1px solid var(--line);padding:.7rem .5rem;min-height:7.5rem;font-size:.8rem}
+.day b{display:block;font:.7rem var(--mono);color:var(--mute);margin-bottom:.4rem}
+.day.on{border-color:var(--a)}.day.on em{color:var(--a);font-style:normal;font-weight:700;display:block}
+@media(max-width:44rem){.week{grid-template-columns:1fr}.day{min-height:0;display:flex;gap:1rem}}
+.plans{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(min-width:48rem){.plans{grid-template-columns:repeat(3,1fr)}}
+.plans>div{background:var(--p);padding:1.75rem}.plans h3{font:800 1.5rem var(--disp);text-transform:uppercase;margin:0}
+.plans .pr{font:900 3rem/1 var(--disp);color:var(--a);margin:.5rem 0}.plans p{color:var(--mute);margin:0}
+footer{padding:2rem 0 3rem;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
+</style></head><body><div class="w">
+<nav><b>IRON LANE</b><span>Liverpool</span></nav>
+<h1>Get <span>strong.</span><br>Stay strong.</h1>
+<p class="lede">One-to-one and small-group personal training. Real programmes, honest numbers, no fads.</p>
+<a class="btn" href="mailto:hello@example.com?subject=Free%20intro%20session">Book a free intro</a><a class="btn o" href="tel:+440000000000">Call</a>
+<section><h2>Pick your goal, see your week</h2>
+<div class="goals" id="goals" role="group" aria-label="Goal"></div><div class="week" id="week" aria-live="polite"></div>
+<p style="color:var(--mute);margin-top:1rem" id="note"></p></section>
+<section><h2>Training</h2><div class="plans">
+<div><h3>1-to-1</h3><div class="pr">£45</div><p>Per session. Fully tailored, tracked every week.</p></div>
+<div><h3>Pairs</h3><div class="pr">£28</div><p>Per person. Train with a friend, share the cost.</p></div>
+<div><h3>Block of 10</h3><div class="pr">£400</div><p>Save £50 and lock in your sessions.</p></div></div></section>
+<footer>Sample design: fictional business, placeholder contact details. Built as a portfolio piece.</footer></div>
+<script>
+const D=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+const G={Strength:{w:["Lower","","Push","","Pull","Full body",""],n:"4 sessions. Progressive overload, logged and reviewed each week."},
+"Fat loss":{w:["Full body","Walk 30","Lower","","Upper","Conditioning",""],n:"3 sessions plus daily steps. Simple nutrition targets, no banned foods."},
+Mobility:{w:["Mobility","","Strength","Mobility","","Strength","Walk"],n:"Joint-friendly strength and daily 10-minute mobility. Good after injury or desk work."}};
+const g=document.getElementById("goals"),wk=document.getElementById("week");
+g.innerHTML=Object.keys(G).map(k=>`<button type="button" aria-pressed="false">${k}</button>`).join("");
+function show(k){[...g.children].forEach(b=>b.setAttribute("aria-pressed",b.textContent===k));
+wk.innerHTML=G[k].w.map((x,i)=>`<div class="day${x?" on":""}"><b>${D[i]}</b>${x?`<em>${x}</em>`:"Rest"}</div>`).join("");document.getElementById("note").textContent=G[k].n}
+g.addEventListener("click",e=>{if(e.target.tagName==="BUTTON")show(e.target.textContent)});show("Strength");
+</script></body></html>

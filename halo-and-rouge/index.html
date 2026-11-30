@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Halo &amp; Rouge — Makeup artist, Liverpool (sample site)</title>
+<meta name="description" content="Bridal, editorial and event makeup in Liverpool. Sample design.">
+<meta property="og:type" content="website"><meta property="og:title" content="Halo &amp; Rouge — Makeup artist, Liverpool (sample site)"><meta property="og:description" content="Bridal, editorial and event makeup in Liverpool. Sample design."><meta property="og:locale" content="en_GB">
+<style>
+:root{--bg:#efe6dc;--ink:#2a1624;--mute:#6b5560;--a:#7a2e4d;--b:#e8c9b8;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 var(--sans);transition:background .5s}
+a{color:inherit}:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.w{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;justify-content:space-between;padding:1.25rem 0;font-size:.9rem}nav b{font:italic 1.25rem var(--serif)}
+nav a{text-decoration:none;margin-left:1.25rem}
+h1{font:400 clamp(3rem,11vw,8rem)/.92 var(--serif);letter-spacing:-.04em;margin:2rem 0 1.5rem}
+h1 i{color:var(--a);transition:color .5s}
+.lede{max-width:38ch;color:var(--mute);font-size:1.15rem}
+.looks{margin:4rem 0;display:grid;grid-template-columns:1fr;gap:2rem;align-items:stretch}
+@media(min-width:48rem){.looks{grid-template-columns:1fr 1.2fr}}
+.pick{display:flex;flex-direction:column;border-top:1px solid #2a162433}
+.pick button{all:unset;cursor:pointer;display:flex;justify-content:space-between;padding:1.1rem 0;border-bottom:1px solid #2a162433;font:1.6rem var(--serif);min-height:3rem}
+.pick button:focus-visible{outline:2px solid var(--a);outline-offset:-2px}
+.pick button span{font:.85rem var(--sans);color:var(--mute);align-self:center}
+.pick button[aria-pressed=true]{color:var(--a);padding-left:.75rem}
+.card{min-height:22rem;padding:2rem;background:linear-gradient(160deg,var(--b),var(--bg) 85%);border:1px solid #2a162426;display:flex;flex-direction:column;justify-content:flex-end;transition:background .5s}
+.card h2{font:400 2.4rem/1 var(--serif);margin:0 0 .5rem}.card p{margin:.25rem 0;max-width:36ch}
+.sw{display:flex;gap:.5rem;margin-top:1rem}.sw i{width:2rem;height:2rem;border-radius:50%;display:block;border:1px solid #2a162433}
+section{padding:3rem 0;border-top:1px solid #2a162433}
+section h2.k{font:.8rem/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:400;margin:0 0 1.5rem}
+.rows{display:grid;gap:0}.rows div{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid #2a162426;font-size:1.1rem}
+.rows em{font:italic 1.1rem var(--serif);color:var(--a)}
+.cta{display:inline-block;background:var(--ink);color:var(--bg);padding:1rem 1.6rem;text-decoration:none;font-weight:600;margin-top:1.5rem;min-height:3rem}
+.cta:hover{background:var(--a)}
+footer{padding:2rem 0 3rem;color:var(--mute);font-size:.85rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div class="w">
+<nav><b>Halo &amp; Rouge</b><div><a href="#looks">Looks</a><a href="#prices">Prices</a><a href="#book">Book</a></div></nav>
+<header><h1>Faces worth <i>looking at.</i></h1><p class="lede">Bridal, editorial and event makeup across Liverpool and Merseyside. Skin first, always.</p></header>
+<section id="looks" class="looks" style="border:0">
+<div class="pick" role="group" aria-label="Choose a look" id="pick"></div>
+<div class="card" id="card" aria-live="polite"></div>
+</section>
+<section id="prices"><h2 class="k">Prices</h2><div class="rows">
+<div>Bridal trial<em>£60</em></div><div>Bridal day (up to 3 hours)<em>from £180</em></div><div>Event or party glam<em>£55</em></div><div>Editorial / shoot (half day)<em>£220</em></div><div>Group bookings<em>quoted</em></div></div>
+<p style="color:var(--mute);margin-top:1rem">Travel within 15 miles of L1 included.</p></section>
+<section id="book"><h2 class="k">Book</h2><p style="font:2rem var(--serif);max-width:20ch;margin:0">Tell me the date, the occasion and the vibe.</p>
+<a class="cta" href="mailto:hello@example.com?subject=Booking%20enquiry">Email an enquiry</a> <a class="cta" style="background:none;color:var(--ink);border:1px solid var(--ink)" href="tel:+440000000000">Call or WhatsApp</a></section>
+<footer>Sample design: fictional business, placeholder contact details. Built as a portfolio piece.</footer>
+</div>
+<script>
+const L=[
+{n:"Bridal",t:"Soft, long-wear, camera-ready",d:"Skin-led base and a trial beforehand so nothing is a surprise on the day.",a:"#7a2e4d",b:"#e8c9b8",s:["#f0d5c4","#c98a8a","#7a2e4d"]},
+{n:"Editorial",t:"Graphic, precise, a bit strange",d:"Bold colour and clean lines for shoots, lookbooks and portfolios.",a:"#1f4d46",b:"#c6d9c3",s:["#c6d9c3","#2f7a6d","#1f4d46"]},
+{n:"Glam",t:"Full evening glamour",d:"Sculpted skin, a statement eye or lip, set to last until the last song.",a:"#8a3a12",b:"#f0c9a0",s:["#f0c9a0","#c4622d","#8a3a12"]},
+{n:"Natural",t:"You, on a very good day",d:"Barely-there coverage that evens skin tone and lifts the eyes.",a:"#4a5a38",b:"#e3dcc0",s:["#e3dcc0","#9aa86f","#4a5a38"]},
+{n:"Prom",t:"Fun, fresh, photo-proof",d:"Age-appropriate looks with a patch test and a plan for touch-ups.",a:"#5b3a86",b:"#d9cdee",s:["#d9cdee","#9a7bc9","#5b3a86"]}];
+const P=document.getElementById("pick"),C=document.getElementById("card"),r=document.documentElement.style;
+P.innerHTML=L.map((l,i)=>`<button type="button" aria-pressed="false" data-i="${i}">${l.n}<span>${l.t}</span></button>`).join("");
+function show(i){const l=L[i];r.setProperty("--a",l.a);r.setProperty("--b",l.b);
+ [...P.children].forEach((b,j)=>b.setAttribute("aria-pressed",j===i));
+ C.innerHTML=`<h2>${l.n}</h2><p>${l.t}.</p><p style="color:var(--mute)">${l.d}</p><div class="sw">${l.s.map(c=>`<i style="background:${c}"></i>`).join("")}</div>`}
+P.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)});show(0);
+</script></body></html>
