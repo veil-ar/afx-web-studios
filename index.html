@@ -1,34 +1,198 @@
 <!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFX Web Studios — Websites for Liverpool small businesses</title>
-<meta name="description" content="Fast, good-looking websites for Liverpool's independent businesses. Fixed prices.">
-<meta property="og:type" content="website"><meta property="og:title" content="AFX Web Studios — Websites for Liverpool small businesses"><meta property="og:description" content="Fast, good-looking websites for Liverpool's independent businesses. Fixed prices."><meta property="og:locale" content="en_GB">
+<meta name="description" content="Fast, good-looking websites for Liverpool's independent businesses: tradespeople, studios, trainers. Fixed prices, free mock-up first.">
+<meta property="og:type" content="website"><meta property="og:title" content="AFX Web Studios — Websites that make the phone ring"><meta property="og:description" content="Fast, good-looking websites for Liverpool's independent businesses. Free mock-up first."><meta property="og:locale" content="en_GB">
 <style>
-:root{--bg:#14151a;--ink:#ebe8df;--mute:#a3a49c;--a:#ff6a3d;--line:#2a2c33;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--mono:ui-monospace,Menlo,Consolas,monospace}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:inherit}:focus-visible{outline:2px solid var(--a);outline-offset:3px}.w{max-width:62rem;margin:0 auto;padding:0 1.25rem}
-nav{padding:1.5rem 0;font:.85rem var(--mono);text-transform:uppercase;letter-spacing:.1em;display:flex;justify-content:space-between}
-h1{font:400 clamp(2.8rem,9vw,6rem)/.98 var(--serif);letter-spacing:-.035em;margin:3rem 0 1.25rem;max-width:15ch}h1 em{color:var(--a)}
-.lede{color:var(--mute);max-width:46ch;font-size:1.2rem}
-h2{font:.8rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:400;margin:4rem 0 1rem}
-.work a{display:grid;gap:.25rem 2rem;padding:1.5rem 0;border-top:1px solid var(--line);text-decoration:none;grid-template-columns:1fr}
-@media(min-width:44rem){.work a{grid-template-columns:1fr 1.2fr auto}}
-.work a:last-child{border-bottom:1px solid var(--line)}.work b{font:400 1.8rem var(--serif)}.work span{color:var(--mute)}
-.work a:hover b{color:var(--a)}.arr{font:var(--mono);color:var(--a)}
-.offer{display:grid;gap:2rem}@media(min-width:44rem){.offer{grid-template-columns:repeat(3,1fr)}}
-.offer h3{font:400 1.4rem var(--serif);margin:0 0 .5rem}.offer p{color:var(--mute);margin:0}
-.cta{display:inline-block;background:var(--a);color:#14151a;font-weight:700;padding:1rem 1.6rem;text-decoration:none;margin-top:2rem;min-height:3rem}
-footer{padding:4rem 0 3rem;color:var(--mute);font-size:.85rem}
-</style></head><body><div class="w">
-<nav><span>AFX Web Studios</span><span>Liverpool</span></nav>
-<h1>Websites that bring in <em>calls and bookings.</em></h1>
-<p class="lede">Built for independent Liverpool businesses without a proper site. Fast on phones, easy to find on Google, and yours to keep.</p>
-<h2>Sample work</h2>
-<div class="work">
-<a href="halo-and-rouge/"><b>Halo &amp; Rouge</b><span>Makeup artist: look picker that recolours the page</span><i class="arr">Open →</i></a>
-<a href="iron-lane-pt/"><b>Iron Lane PT</b><span>Personal trainer: pick a goal, see your week</span><i class="arr">Open →</i></a>
-<a href="mersey-plastering/"><b>Mersey Plastering Co</b><span>Plasterer: before/after slider, click-to-call</span><i class="arr">Open →</i></a><a href="chatbot-demo/"><b>Quote assistant (demo)</b><span>Chatbot that collects job details and passes them on</span><i class="arr">Open →</i></a></div>
-<h2>What you get</h2>
-<div class="offer"><div><h3>Built to be found</h3><p>Google Business-friendly structure, fast load, and clear local wording.</p></div><div><h3>Built to convert</h3><p>One obvious next step: call, book or message. No clutter.</p></div><div><h3>Fixed price</h3><p>Agreed up front. No surprise fees, and you own the site.</p></div></div>
-<a class="cta" href="mailto:afxwebstudios@gmail.com?subject=Website%20enquiry">Get a free mock-up</a>
-<footer>© AFX Web Studios. The sample sites are fictional businesses made to show our style.</footer></div></body></html>
+:root{--bg:#0e0f13;--panel:#15171c;--line:#262a31;--ink:#ece8df;--mute:#a2a59d;--a:#c8f542;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;
+--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.55 var(--sans);overflow-x:hidden;font-variant-numeric:tabular-nums}
+a{color:inherit}:focus-visible{outline:2px solid var(--a);outline-offset:4px}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+main,header,footer{position:relative;z-index:1}
+.w{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+#bar{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--a);transform:scaleX(0);transform-origin:0 50%;z-index:20}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.4rem 0;font:.8rem var(--mono);text-transform:uppercase;letter-spacing:.12em}
+nav b{font:700 1.3rem var(--sans);letter-spacing:-.02em;text-transform:none}nav b i{display:inline-block;width:.42rem;height:.42rem;background:var(--a);margin-left:.15rem}
+nav a{text-decoration:none;margin-left:1.5rem;color:var(--mute);transition:color .2s}nav a:hover{color:var(--ink)}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:3rem 0 5rem}
+h1{font:400 clamp(3rem,10.5vw,8.5rem)/.94 var(--serif);letter-spacing:-.03em;margin:0;max-width:12ch}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+h1 .wd{display:inline-block}
+h1 em{color:var(--a);font-style:normal}
+.sub{max-width:40ch;color:var(--mute);font-size:1.2rem;margin:2rem 0 0}
+.cta{display:inline-flex;align-items:center;gap:.6rem;background:var(--a);color:#0e0f13;font-weight:700;text-decoration:none;padding:1rem 1.5rem;margin-top:2.25rem;min-height:3rem;will-change:transform}
+.cta{overflow:hidden;transition:scale .15s ease-out,filter .2s}.cta:hover{filter:brightness(.92)}.cta:active,.ct a.big:active{scale:.97}.ct a.big{transition:scale .15s ease-out,color .2s}
+.cta .sw{display:inline-grid;height:1.55em;overflow:hidden}.cta .sw>span{grid-area:1/1;transition:transform .4s var(--ease)}.cta .sw>span+span{transform:translateY(120%)}.cta:hover .sw>span:first-child,.cta:focus-visible .sw>span:first-child{transform:translateY(-120%)}.cta:hover .sw>span+span,.cta:focus-visible .sw>span+span{transform:none}
+.scroll{position:absolute;bottom:1.5rem;left:1.25rem;font:.75rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.scroll:after{content:"";display:inline-block;width:3rem;height:1px;background:var(--mute);vertical-align:middle;margin-left:.8rem;transform-origin:0 50%;animation:ln 2.4s var(--ease) infinite}
+@keyframes ln{0%{transform:scaleX(0)}60%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+/* statement */
+.stmt{height:230vh;position:relative}
+.stmt .pin{position:sticky;top:0;height:100vh;display:flex;align-items:center}
+.stmt p{font:400 clamp(1.9rem,4.6vw,3.6rem)/1.14 var(--serif);letter-spacing:-.025em;margin:0;max-width:26ch}
+.stmt .t{opacity:.16;transition:opacity .35s}.stmt .t.on{opacity:1}
+/* work */
+.sec{padding:6rem 0}
+h2{font:.8rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:400;margin:0 0 .75rem}
+.lead{font:400 clamp(2rem,4.4vw,3.2rem)/1.08 var(--serif);letter-spacing:-.02em;margin:0 0 1rem;max-width:18ch}
+.note{color:var(--mute);margin:0 0 3.5rem;max-width:44ch}
+.grid{display:grid;gap:3rem 2rem;grid-template-columns:1fr;perspective:1400px}
+@media(min-width:56rem){.grid{grid-template-columns:1fr 1fr}.grid .card:nth-child(even){margin-top:7rem}}
+.card{display:block;text-decoration:none;position:relative;will-change:transform;transform-style:preserve-3d}
+.tag{display:flex;justify-content:space-between;font:.75rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:.8rem}
+.view{position:relative;aspect-ratio:16/10;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px -22px #000a;transition:box-shadow .4s var(--ease)}
+.card.hot .view{box-shadow:0 40px 70px -26px #000c}
+.view iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
+.view:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#ffffff26,transparent 46%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card.hot .view:after{opacity:1}
+.meta{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-top:1rem}
+.meta b{font:400 1.7rem/1.1 var(--serif);letter-spacing:-.02em}.meta span{color:var(--mute);font-size:.95rem}
+.go{font:.8rem var(--mono);color:var(--a);white-space:nowrap;transition:transform .35s var(--ease)}.card.hot .go{transform:translateX(6px)}
+/* process */
+.steps{list-style:none;margin:3rem 0 0;padding:0;display:grid;gap:2.5rem;counter-reset:s}
+@media(min-width:56rem){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{counter-increment:s;border-top:1px solid var(--line);padding-top:1.25rem}
+.steps li:before{content:"";display:block;width:.7rem;height:.7rem;background:var(--a);margin-bottom:1.25rem}
+.steps b{display:block;font-size:1.25rem;margin-bottom:.4rem}.steps p{margin:0;color:var(--mute);max-width:32ch}
+/* contact */
+.ct{padding:7rem 0 5rem}
+.ct a.big{display:inline-block;font:400 clamp(1.7rem,6.4vw,5rem)/1 var(--serif);letter-spacing:-.04em;text-decoration:none;border-bottom:2px solid var(--a);padding-bottom:.15em;word-break:break-all;will-change:transform}
+.ct a.big:hover{color:var(--a)}
+footer{padding:2rem 0 3rem;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
+/* cursor ring (fine pointers) */
+.ring{position:fixed;left:0;top:0;width:3.2rem;height:3.2rem;margin:-1.6rem 0 0 -1.6rem;border:1px solid var(--a);border-radius:50%;pointer-events:none;z-index:30;opacity:0;display:grid;place-items:center;font:.62rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#0e0f13;transition:opacity .25s,background .25s}
+.ring.on{opacity:1}.ring.over{background:var(--a)}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js h1 .wd{transform:translateY(105%);animation:rise 1s var(--ease) forwards;animation-delay:calc(var(--i)*70ms + 150ms)}
+@keyframes rise{to{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.js h1 .wd{transform:none;animation:none}.scroll:after{animation:none}.stmt{height:auto;padding:5rem 0}.stmt .pin{position:static;height:auto}.stmt .t{opacity:1}}
+</style></head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas><div id="bar"></div><div class="ring" id="ring" aria-hidden="true"></div>
+<header><div class="w"><nav><b>AFX<i></i></b><div><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+<section class="hero"><div class="w">
+<h1 id="h1" aria-label="Websites that make the phone ring"><span class="ln"><span class="wd">Websites</span> <span class="wd">that</span></span><span class="ln"><span class="wd">make</span> <span class="wd">the</span></span><span class="ln"><span class="wd"><em>phone</em></span> <span class="wd"><em>ring</em></span></span></h1>
+<p class="sub rv" style="--d:500ms">Fast, clear sites for Liverpool tradespeople, studios and trainers. Built around one thing: getting the next customer to call or book.</p>
+<a class="cta rv" id="cta" style="--d:650ms" href="#contact"><span class="sw"><span>Get a free mock-up</span><span aria-hidden="true">Tell us your trade →</span></span></a>
+</div><span class="scroll">Scroll</span></section>
+
+<section class="stmt" id="stmt"><div class="pin"><div class="w"><p id="stmtp">Most local businesses lose customers to a weak Google result. We build sites that load fast, show your real work, answer what people searched for, and make booking one tap.</p></div></div></section>
+
+<section class="sec" id="work"><div class="w">
+<h2 class="rv">Sample work</h2>
+<p class="lead rv">Built to show the style. Hover to browse.</p>
+<p class="note rv">Fictional businesses, made to show how your site could look. Each preview is the real page, running live.</p>
+<div class="grid" id="grid">
+<a class="card rv" href="halo-and-rouge/" aria-label="Open Halo and Rouge, a makeup artist sample site"><div class="tag"><span>Makeup artist</span><span>Look picker</span></div><div class="view"><iframe src="halo-and-rouge/" title="Preview of Halo and Rouge" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Halo &amp; Rouge</b><br><span>Pick a look and the whole page recolours.</span></div><span class="go">Open →</span></div></a>
+<a class="card rv" style="--d:120ms" href="iron-lane-pt/" aria-label="Open Iron Lane PT, a personal trainer sample site"><div class="tag"><span>Personal trainer</span><span>Goal planner</span></div><div class="view"><iframe src="iron-lane-pt/" title="Preview of Iron Lane PT" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Iron Lane PT</b><br><span>Choose a goal, see your training week.</span></div><span class="go">Open →</span></div></a>
+<a class="card rv" href="mersey-plastering/" aria-label="Open Mersey Plastering Co, a plasterer sample site"><div class="tag"><span>Tradesperson</span><span>Before / after</span></div><div class="view"><iframe src="mersey-plastering/" title="Preview of Mersey Plastering Co" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Mersey Plastering Co</b><br><span>A big call button and a drag-to-compare slider.</span></div><span class="go">Open →</span></div></a>
+<a class="card rv" style="--d:120ms" href="chatbot-demo/" aria-label="Open the quote assistant chatbot demo"><div class="tag"><span>Chatbot</span><span>Quote assistant</span></div><div class="view"><iframe src="chatbot-demo/" title="Preview of the quote assistant demo" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Quote assistant</b><br><span>Collects job details and hands them over.</span></div><span class="go">Open →</span></div></a>
+</div></div></section>
+
+<section class="sec" id="process"><div class="w">
+<h2 class="rv">How it works</h2>
+<p class="lead rv">Free to look at before you commit.</p>
+<ol class="steps">
+<li class="rv"><b>We build a mock-up</b><p>A real preview in the style of your trade, using what's already public about you.</p></li>
+<li class="rv" style="--d:120ms"><b>You decide</b><p>Like it? We finish it with your photos, reviews and prices. Want a change? Send a screenshot and an exact colour code. Don't like it? You owe nothing.</p></li>
+<li class="rv" style="--d:240ms"><b>We launch and stay close</b><p>Live on your own address, linked to Google, with edits when you need them.</p></li>
+</ol></div></section>
+
+<section class="ct" id="contact"><div class="w">
+<h2 class="rv">Contact</h2>
+<p class="lead rv">Tell us what you do. We'll send a mock-up.</p>
+<a class="big rv" id="mail" href="mailto:afxwebstudios@gmail.com?subject=Website%20enquiry">afxwebstudios@gmail.com</a>
+</div></section>
+</main>
+<footer><div class="w">© AFX Web Studios, Liverpool. The sample sites are fictional businesses made to show our style. This site uses no cookies or tracking.</div></footer>
+
+<script>
+(()=>{
+const root=document.documentElement;root.classList.add('js');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+/* hero words get stagger indexes */
+$$('#h1 .wd').forEach((w,i)=>w.style.setProperty('--i',i));
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -6% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+/* statement: words light up with scroll */
+const sp=$('#stmtp');sp.innerHTML=sp.textContent.trim().split(/\s+/).map(w=>`<span class="t">${w}</span>`).join(' ');
+const words=$$('#stmtp .t'),stmt=$('#stmt');
+/* scroll loop: progress bar, statement, bg flow */
+let sy=0,ticking=false;
+function onScroll(){sy=scrollY;if(ticking)return;ticking=true;requestAnimationFrame(()=>{ticking=false;
+ const max=root.scrollHeight-innerHeight;$('#bar').style.transform=`scaleX(${max>0?sy/max:0})`;
+ if(!reduce){const r=stmt.getBoundingClientRect(),p=clamp(-r.top/(r.height-innerHeight),0,1);const n=Math.round(p*1.15*words.length);words.forEach((w,i)=>w.classList.toggle('on',i<n))}
+});}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* ---- living background: flow field that reacts to cursor and scroll ---- */
+const cv=$('#bg'),cx=cv.getContext('2d');let W=0,H=0,dpr=1,P=[],mx=-9999,my=-9999,T=0;
+const noise=(x,y,t)=>Math.sin(x*.0021+t)+Math.sin(y*.0027-t*1.3)+Math.sin((x+y)*.0012+t*.7);
+function size(){dpr=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+ const n=clamp(Math.round(W*H/(fine?9500:17000)),60,200);P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,px:0,py:0,vx:0,vy:0}));cx.fillStyle='#0e0f13';cx.fillRect(0,0,W,H)}
+function step(fade){cx.fillStyle=`rgba(14,15,19,${fade})`;cx.fillRect(0,0,W,H);cx.lineWidth=1;
+ for(const p of P){p.px=p.x;p.py=p.y;const a=noise(p.x,p.y,T)*1.6;p.vx+=Math.cos(a)*.07;p.vy+=Math.sin(a)*.07;
+  const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<170){const f=(1-d/170)*.9;p.vx+=dx/d*f;p.vy+=dy/d*f}
+  p.vx*=.94;p.vy*=.94;p.x+=p.vx;p.y+=p.vy;
+  const sp=Math.hypot(p.vx,p.vy);cx.strokeStyle=`rgba(200,245,66,${clamp(.05+sp*.12,.05,.4)})`;cx.beginPath();cx.moveTo(p.px,p.py);cx.lineTo(p.x,p.y);cx.stroke();
+  if(p.x<0)p.x=p.px=W;else if(p.x>W)p.x=p.px=0;if(p.y<0)p.y=p.py=H;else if(p.y>H)p.y=p.py=0}}
+size();
+if(reduce){for(let i=0;i<160;i++)step(.0);}else{
+ let last=0;(function loop(t){if(t-last>15){last=t;T=t*.00012+sy*.0004;step(.07)}requestAnimationFrame(loop)})(0);}
+addEventListener('resize',()=>{size();layout()},{passive:true});
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY},{passive:true});
+addEventListener('pointerleave',()=>{mx=my=-9999});
+/* ---- springs ---- */
+class Spring{constructor(k,c,x=0){this.k=k;this.c=c;this.x=x;this.v=0;this.t=x}
+ step(dt){const a=-this.k*(this.x-this.t)-this.c*this.v;this.v+=a*dt;this.x+=this.v*dt}
+ get rest(){return Math.abs(this.v)<.002&&Math.abs(this.x-this.t)<.002}}
+/* ---- project cards: live preview, human-like expansion ---- */
+const cards=$$('.card').map(el=>{
+ const f=el.querySelector('iframe'),v=el.querySelector('.view');
+ return{el,f,v,open:new Spring(120,10),rx:new Spring(80,11),ry:new Spring(80,11),scr:new Spring(16,7),hot:false,max:0}});
+function layout(){cards.forEach(c=>{const s=c.v.clientWidth/1280;c.f.style.transform=`scale(${s})`;c.f.style.height=Math.ceil(c.v.clientHeight/s)+'px'})}
+cards.forEach(c=>c.f.addEventListener('load',layout));layout();
+if('ResizeObserver'in window)cards.forEach(c=>new ResizeObserver(layout).observe(c.v));
+let running=false,lt=0;
+function anyHot(){return cards.some(c=>c.hot)}
+function setHot(c,on){c.hot=on;c.el.classList.toggle('hot',on);
+ cards.forEach(o=>{o.open.t=o.hot?1:(anyHot()?-.35:0)});
+ if(on){try{const d=c.f.contentDocument;c.max=Math.max(0,d.documentElement.scrollHeight-1000)}catch(e){c.max=0}c.scr.t=Math.min(c.max,1100)}else{c.scr.t=0;c.rx.t=0;c.ry.t=0}
+ kick()}
+function kick(){if(!running&&!reduce){running=true;lt=performance.now();requestAnimationFrame(tick)}}
+function tick(now){const dt=Math.min(.033,(now-lt)/1000);lt=now;let busy=false;
+ for(const c of cards){for(const s of[c.open,c.rx,c.ry,c.scr]){s.step(dt);if(!s.rest)busy=true}
+  const o=c.open.x;c.el.style.transform=`translateY(${-10*o}px) scale(${1+.065*o}) rotateX(${c.rx.x}deg) rotateY(${c.ry.x}deg)`;c.el.style.opacity=o<0?1+o*.9:1;c.el.style.zIndex=c.hot?5:1;
+  try{c.f.contentWindow.scrollTo(0,c.scr.x)}catch(e){}}
+ if(busy||anyHot())requestAnimationFrame(tick);else running=false}
+if(!reduce){
+ cards.forEach(c=>{
+  if(fine){
+   c.el.addEventListener('pointerenter',()=>setHot(c,true));
+   c.el.addEventListener('pointerleave',()=>setHot(c,false));
+   c.el.addEventListener('pointermove',e=>{const r=c.el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+    c.ry.t=px*9;c.rx.t=-py*7;c.v.style.setProperty('--mx',(px+.5)*100+'%');c.v.style.setProperty('--my',(py+.5)*100+'%');kick()});
+  }
+  c.el.addEventListener('focus',()=>setHot(c,true));c.el.addEventListener('blur',()=>setHot(c,false));
+ });
+ if(!fine){const vis=new IntersectionObserver(es=>es.forEach(e=>{const c=cards.find(x=>x.el===e.target);if(c&&c.hot!==(e.intersectionRatio>.7)){cards.forEach(o=>{if(o!==c&&o.hot)setHot(o,false)});setHot(c,e.intersectionRatio>.7)}}),{threshold:[0,.7,1]});cards.forEach(c=>vis.observe(c.el))}
+}
+/* ---- cursor ring + magnetic buttons (fine pointers only) ---- */
+if(fine&&!reduce){const ring=$('#ring'),rx=new Spring(260,24),ry=new Spring(260,24);let rr=0;
+ addEventListener('pointermove',e=>{ring.classList.add('on');rx.t=e.clientX;ry.t=e.clientY;if(!rr){rr=1;let l=performance.now();(function f(n){const dt=Math.min(.033,(n-l)/1000);l=n;rx.step(dt);ry.step(dt);ring.style.transform=`translate(${rx.x}px,${ry.y}px)`;requestAnimationFrame(f)})(l)}},{passive:true});
+ document.addEventListener('pointerover',e=>{const on=!!e.target.closest('.card');ring.classList.toggle('over',on);ring.textContent=on?'Open':''});
+ document.addEventListener('pointerleave',()=>ring.classList.remove('on'));
+ $$('#cta,#mail').forEach(b=>{let tx=0,ty=0;b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();tx=(e.clientX-r.left-r.width/2)*.18;ty=(e.clientY-r.top-r.height/2)*.28;b.style.transform=`translate(${tx}px,${ty}px)`});
+  b.addEventListener('pointerleave',()=>{b.style.transition='transform .5s cubic-bezier(.2,1.4,.3,1)';b.style.transform='';setTimeout(()=>b.style.transition='',500)})});
+}
+})();
+</script></body></html>
