@@ -59,7 +59,7 @@ h2{font:.8rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:va
 .steps b{display:block;font-size:1.25rem;margin-bottom:.4rem}.steps p{margin:0;color:var(--mute);max-width:32ch}
 /* contact */
 .ct{padding:7rem 0 5rem}
-.ct a.big{display:inline-block;font:400 clamp(1.7rem,6.4vw,5rem)/1 var(--serif);letter-spacing:-.04em;text-decoration:none;border-bottom:2px solid var(--a);padding-bottom:.15em;word-break:break-all;will-change:transform}
+.ct a.big{display:inline-block;min-height:2.75rem;font:400 clamp(1.7rem,6.4vw,5rem)/1 var(--serif);letter-spacing:-.04em;text-decoration:none;border-bottom:2px solid var(--a);padding-bottom:.15em;word-break:break-all;will-change:transform}
 .ct a.big:hover{color:var(--a)}
 footer{padding:2rem 0 3rem;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
 /* cursor ring (fine pointers) */
@@ -89,10 +89,10 @@ footer{padding:2rem 0 3rem;color:var(--mute);font-size:.85rem;border-top:1px sol
 <p class="lead rv">Built to show the style. Hover to browse.</p>
 <p class="note rv">Fictional businesses, made to show how your site could look. Each preview is the real page, running live.</p>
 <div class="grid" id="grid">
-<a class="card rv" href="halo-and-rouge/" aria-label="Open Halo and Rouge, a makeup artist sample site"><div class="tag"><span>Makeup artist</span><span>Look picker</span></div><div class="view"><iframe src="halo-and-rouge/" title="Preview of Halo and Rouge" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Halo &amp; Rouge</b><br><span>Pick a look and the whole page recolours.</span></div><span class="go">Open →</span></div></a>
-<a class="card rv" style="--d:120ms" href="iron-lane-pt/" aria-label="Open Iron Lane PT, a personal trainer sample site"><div class="tag"><span>Personal trainer</span><span>Goal planner</span></div><div class="view"><iframe src="iron-lane-pt/" title="Preview of Iron Lane PT" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Iron Lane PT</b><br><span>Choose a goal, see your training week.</span></div><span class="go">Open →</span></div></a>
-<a class="card rv" href="mersey-plastering/" aria-label="Open Mersey Plastering Co, a plasterer sample site"><div class="tag"><span>Tradesperson</span><span>Before / after</span></div><div class="view"><iframe src="mersey-plastering/" title="Preview of Mersey Plastering Co" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Mersey Plastering Co</b><br><span>A big call button and a drag-to-compare slider.</span></div><span class="go">Open →</span></div></a>
-<a class="card rv" style="--d:120ms" href="chatbot-demo/" aria-label="Open the quote assistant chatbot demo"><div class="tag"><span>Chatbot</span><span>Quote assistant</span></div><div class="view"><iframe src="chatbot-demo/" title="Preview of the quote assistant demo" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Quote assistant</b><br><span>Collects job details and hands them over.</span></div><span class="go">Open →</span></div></a>
+<a class="card rv" href="halo-and-rouge/" aria-label="Open Halo and Rouge, a makeup artist sample site"><div class="tag"><span>Makeup artist</span><span>Look picker</span></div><div class="view"><iframe src="halo-and-rouge/" title="Preview of Halo and Rouge" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Halo &amp; Rouge</b><br><span>Pick a look and the whole page recolours.</span></div><span class="go">Open →</span></div></a>
+<a class="card rv" style="--d:120ms" href="iron-lane-pt/" aria-label="Open Iron Lane PT, a personal trainer sample site"><div class="tag"><span>Personal trainer</span><span>Goal planner</span></div><div class="view"><iframe src="iron-lane-pt/" title="Preview of Iron Lane PT" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Iron Lane PT</b><br><span>Choose a goal, see your training week.</span></div><span class="go">Open →</span></div></a>
+<a class="card rv" href="mersey-plastering/" aria-label="Open Mersey Plastering Co, a plasterer sample site"><div class="tag"><span>Tradesperson</span><span>Before / after</span></div><div class="view"><iframe src="mersey-plastering/" title="Preview of Mersey Plastering Co" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Mersey Plastering Co</b><br><span>A big call button and a drag-to-compare slider.</span></div><span class="go">Open →</span></div></a>
+<a class="card rv" style="--d:120ms" href="chatbot-demo/" aria-label="Open the quote assistant chatbot demo"><div class="tag"><span>Chatbot</span><span>Quote assistant</span></div><div class="view"><iframe src="chatbot-demo/" title="Preview of the quote assistant demo" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Quote assistant</b><br><span>Collects job details and hands them over.</span></div><span class="go">Open →</span></div></a>
 </div></div></section>
 
 <section class="sec" id="process"><div class="w">
@@ -188,7 +188,7 @@ if(!reduce){
 }
 /* ---- cursor ring + magnetic buttons (fine pointers only) ---- */
 if(fine&&!reduce){const ring=$('#ring'),rx=new Spring(260,24),ry=new Spring(260,24);let rr=0;
- addEventListener('pointermove',e=>{ring.classList.add('on');rx.t=e.clientX;ry.t=e.clientY;if(!rr){rr=1;let l=performance.now();(function f(n){const dt=Math.min(.033,(n-l)/1000);l=n;rx.step(dt);ry.step(dt);ring.style.transform=`translate(${rx.x}px,${ry.y}px)`;requestAnimationFrame(f)})(l)}},{passive:true});
+ addEventListener('pointermove',e=>{ring.classList.add('on');rx.t=e.clientX;ry.t=e.clientY;if(!rr){rr=1;let l=performance.now();(function f(n){const dt=Math.min(.033,(n-l)/1000);l=n;rx.step(dt);ry.step(dt);ring.style.transform=`translate(${rx.x}px,${ry.x}px)`;requestAnimationFrame(f)})(l)}},{passive:true});
  document.addEventListener('pointerover',e=>{const on=!!e.target.closest('.card');ring.classList.toggle('over',on);ring.textContent=on?'Open':''});
  document.addEventListener('pointerleave',()=>ring.classList.remove('on'));
  $$('#cta,#mail').forEach(b=>{let tx=0,ty=0;b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();tx=(e.clientX-r.left-r.width/2)*.18;ty=(e.clientY-r.top-r.height/2)*.28;b.style.transform=`translate(${tx}px,${ty}px)`});
