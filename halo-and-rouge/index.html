@@ -617,11 +617,16 @@ occ.addEventListener('change',function(){
 });
 
 /* reveals */
-var rv=$$('.rv,.cr');
+var rv=$$('.rv'),cr=$$('.cr');
 if('IntersectionObserver' in window){
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -4% 0px'});
  rv.forEach(function(e){io.observe(e)});
-}else rv.forEach(function(e){e.classList.add('in')});
+ /* .cr elements hide themselves with clip-path, which makes the observer treat them as invisible,
+    so watch their parent and reveal the children when it is on screen */
+ var hosts=[];cr.forEach(function(c){if(hosts.indexOf(c.parentElement)<0)hosts.push(c.parentElement)});
+ var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){cr.forEach(function(c){if(c.parentElement===e.target)c.classList.add('in')});cio.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px -6% 0px'});
+ hosts.forEach(function(h){cio.observe(h)});
+}else{rv.forEach(function(e){e.classList.add('in')});cr.forEach(function(e){e.classList.add('in')})}
 
 /* parallax */
 var px=$$('.px[data-sp]'),tick=false;

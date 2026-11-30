@@ -554,22 +554,30 @@ html.show-all .ln{transform:none}
   window.__bb = 1;
 
   /* scroll reveals: IntersectionObserver only, no pointer events */
-  var els = [].slice.call(d.querySelectorAll('.rv,.pop,.dr'));
+  var els = [].slice.call(d.querySelectorAll('.rv,.dr'));
+  var pops = [].slice.call(d.querySelectorAll('.pop'));
   if (!('IntersectionObserver' in window)) {
-    els.forEach(function (e) { e.classList.add('in', 'vis'); });
+    els.concat(pops).forEach(function (e) { e.classList.add('in', 'vis'); });
   } else {
     var io = new IntersectionObserver(function (list) {
       list.forEach(function (en) {
-        var t = en.target;
-        if (en.isIntersecting) {
-          t.classList.add('in', 'vis');
-          if (!t.classList.contains('pop')) io.unobserve(t);
-        } else {
-          t.classList.remove('vis');
-        }
+        if (en.isIntersecting) { en.target.classList.add('in', 'vis'); io.unobserve(en.target); }
       });
     }, { threshold: 0.1, rootMargin: '0px 0px -4% 0px' });
     els.forEach(function (e) { io.observe(e); });
+    /* flowers sit outside their clipping section, so a flower itself never "intersects":
+       watch the section that holds it and pop its flowers in when the section is on screen */
+    var hosts = [];
+    pops.forEach(function (p) { if (hosts.indexOf(p.parentElement) < 0) hosts.push(p.parentElement); });
+    var hio = new IntersectionObserver(function (list) {
+      list.forEach(function (en) {
+        pops.forEach(function (k) {
+          if (k.parentElement !== en.target) return;
+          if (en.isIntersecting) k.classList.add('in', 'vis'); else k.classList.remove('vis');
+        });
+      });
+    }, { threshold: 0.08 });
+    hosts.forEach(function (h) { hio.observe(h); });
   }
 
   /* order note */
