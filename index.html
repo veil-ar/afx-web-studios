@@ -7,7 +7,7 @@
 :root{--bg:#0e0f13;--panel:#15171c;--line:#262a31;--ink:#ece8df;--mute:#a2a59d;--a:#c8f542;
 --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;
 --ease:cubic-bezier(.2,.7,.2,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scrollbar-width:none}html::-webkit-scrollbar{display:none;width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.55 var(--sans);overflow-x:hidden;font-variant-numeric:tabular-nums}
 a{color:inherit}:focus-visible{outline:2px solid var(--a);outline-offset:4px}
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
@@ -62,6 +62,22 @@ h2{font:.8rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:va
 .ct a.big{display:inline-block;min-height:2.75rem;font:400 clamp(1.7rem,6.4vw,5rem)/1 var(--serif);letter-spacing:-.04em;text-decoration:none;border-bottom:2px solid var(--a);padding-bottom:.15em;word-break:break-all;will-change:transform}
 .ct a.big:hover{color:var(--a)}
 footer{padding:2rem 0 3rem;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem}.foot p{margin:0;max-width:52ch}
+.up{flex:none;width:3.5rem;height:3.5rem;border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;overflow:hidden;transition:background .25s,color .25s,border-color .25s,scale .15s ease-out}
+.up:hover,.up:focus-visible{background:var(--a);color:#0e0f13;border-color:var(--a)}.up:active{scale:.94}
+.up svg{grid-area:1/1;width:1.25rem;height:1.25rem;transition:transform .45s var(--ease)}.up svg+svg{transform:translateY(160%)}
+.up:hover svg:first-child,.up:focus-visible svg:first-child{transform:translateY(-160%)}.up:hover svg+svg,.up:focus-visible svg+svg{transform:none}
+/* custom scroll rail */
+.rail{position:fixed;top:14vh;bottom:14vh;right:6px;width:22px;z-index:25;touch-action:none;opacity:.55;transition:opacity .3s}
+.rail.on,.rail:hover{opacity:1}
+.rail:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--line)}
+.rail .tk{position:absolute;left:50%;width:9px;height:1px;background:var(--mute);transform:translateX(-50%);pointer-events:none}
+.rail .th{position:absolute;left:50%;width:4px;margin-left:-2px;border-radius:2px;background:var(--a);cursor:grab;top:0;min-height:36px;will-change:transform}
+.rail .th:before{content:"";position:absolute;inset:0 -9px}
+.rail.drag .th{cursor:grabbing;width:6px;margin-left:-3px}
+.rail .tg{position:absolute;right:26px;top:0;white-space:nowrap;font:.7rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:#0e0f13e6;padding:.25rem .5rem;border:1px solid var(--line);opacity:0;transform:translateX(8px);transition:opacity .25s,transform .35s var(--ease);pointer-events:none}
+.rail.on .tg,.rail:hover .tg,.rail.drag .tg{opacity:1;transform:none}
+@media(max-width:40rem){.rail{right:2px;width:18px}.rail .tk{display:none}.rail .tg{display:none}}
 /* cursor ring (fine pointers) */
 .ring{position:fixed;left:0;top:0;width:3.2rem;height:3.2rem;margin:-1.6rem 0 0 -1.6rem;border:1px solid var(--a);border-radius:50%;pointer-events:none;z-index:30;opacity:0;display:grid;place-items:center;font:.62rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#0e0f13;transition:opacity .25s,background .25s}
 .ring.on{opacity:1}.ring.over{background:var(--a)}
@@ -89,6 +105,7 @@ footer{padding:2rem 0 3rem;color:var(--mute);font-size:.85rem;border-top:1px sol
 <p class="lead rv">Built to show the style. Hover to browse.</p>
 <p class="note rv">Fictional businesses, made to show how your site could look. Each preview is the real page, running live.</p>
 <div class="grid" id="grid">
+<a class="card rv" href="bloom-and-bramble/" aria-label="Open Bloom and Bramble, a florist sample site"><div class="tag"><span>Florist</span><span>Scrapbook notebook</span></div><div class="view"><iframe src="bloom-and-bramble/" title="Preview of Bloom and Bramble" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Bloom &amp; Bramble</b><br><span>Paper-cut flowers pop in, and you build your order on a notebook page.</span></div><span class="go">Open →</span></div></a>
 <a class="card rv" href="halo-and-rouge/" aria-label="Open Halo and Rouge, a makeup artist sample site"><div class="tag"><span>Makeup artist</span><span>Look picker</span></div><div class="view"><iframe src="halo-and-rouge/" title="Preview of Halo and Rouge" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Halo &amp; Rouge</b><br><span>Pick a look and the whole page recolours.</span></div><span class="go">Open →</span></div></a>
 <a class="card rv" style="--d:120ms" href="iron-lane-pt/" aria-label="Open Iron Lane PT, a personal trainer sample site"><div class="tag"><span>Personal trainer</span><span>Goal planner</span></div><div class="view"><iframe src="iron-lane-pt/" title="Preview of Iron Lane PT" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Iron Lane PT</b><br><span>Choose a goal, see your training week.</span></div><span class="go">Open →</span></div></a>
 <a class="card rv" href="mersey-plastering/" aria-label="Open Mersey Plastering Co, a plasterer sample site"><div class="tag"><span>Tradesperson</span><span>Before / after</span></div><div class="view"><iframe src="mersey-plastering/" title="Preview of Mersey Plastering Co" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div><div class="meta"><div><b>Mersey Plastering Co</b><br><span>A big call button and a drag-to-compare slider.</span></div><span class="go">Open →</span></div></a>
@@ -110,7 +127,8 @@ footer{padding:2rem 0 3rem;color:var(--mute);font-size:.85rem;border-top:1px sol
 <a class="big rv" id="mail" href="mailto:afxwebstudios@gmail.com?subject=Website%20enquiry">afxwebstudios@gmail.com</a>
 </div></section>
 </main>
-<footer><div class="w">© AFX Web Studios, Liverpool. The sample sites are fictional businesses made to show our style. This site uses no cookies or tracking.</div></footer>
+<footer><div class="w foot"><p>© AFX Web Studios, Liverpool. The sample sites are fictional businesses made to show our style. This site uses no cookies or tracking.</p><button class="up" id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div></footer>
+<div class="rail" id="rail" aria-hidden="true"><div class="th" id="th"></div><div class="tg" id="tg">Home</div></div>
 
 <script>
 (()=>{
@@ -194,5 +212,27 @@ if(fine&&!reduce){const ring=$('#ring'),rx=new Spring(260,24),ry=new Spring(260,
  $$('#cta,#mail').forEach(b=>{let tx=0,ty=0;b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();tx=(e.clientX-r.left-r.width/2)*.18;ty=(e.clientY-r.top-r.height/2)*.28;b.style.transform=`translate(${tx}px,${ty}px)`});
   b.addEventListener('pointerleave',()=>{b.style.transition='transform .5s cubic-bezier(.2,1.4,.3,1)';b.style.transform='';setTimeout(()=>b.style.transition='',500)})});
 }
+/* ---- back to top ---- */
+$('#up').addEventListener('click',()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'}));
+/* ---- custom scroll rail (replaces the native scrollbar; wheel, keys and touch still scroll natively) ---- */
+(()=>{const rail=$('#rail'),th=$('#th'),tg=$('#tg');
+ const secs=[['Home','body'],['Approach','#stmt'],['Work','#work'],['How','#process'],['Contact','#contact']];
+ const sp=new Spring(260,26);let H=0,thH=36,max=1,ticks=[],idle=0,drag=false,off=0,run=false,lt=0;
+ function metrics(){H=rail.clientHeight;max=Math.max(1,root.scrollHeight-innerHeight);thH=clamp(H*innerHeight/root.scrollHeight,36,H);th.style.height=thH+'px';
+  ticks.forEach(t=>t.remove());ticks=secs.slice(1).map(([n,q])=>{const el=$(q),t=document.createElement('i');t.className='tk';t.style.top=clamp(el.getBoundingClientRect().top+scrollY,0,max)/max*(H-thH)+thH/2+'px';rail.appendChild(t);return t})}
+ const yFor=()=>scrollY/max*(H-thH);
+ function label(){let cur=secs[0][0];for(const [n,q] of secs){const el=$(q);if(el.getBoundingClientRect().top+scrollY<=scrollY+innerHeight*.4)cur=n}tg.textContent=cur;tg.style.top=clamp(sp.x+thH/2-12,0,H-24)+'px'}
+ function frame(now){const dt=Math.min(.033,(now-lt)/1000);lt=now;sp.t=yFor();if(reduce||drag)sp.x=sp.t;else sp.step(dt);
+  th.style.transform=`translateY(${sp.x}px)`;label();if(!sp.rest||drag)requestAnimationFrame(frame);else run=false}
+ function kick(){if(!run){run=true;lt=performance.now();requestAnimationFrame(frame)}}
+ function wake(){rail.classList.add('on');clearTimeout(idle);if(!drag)idle=setTimeout(()=>rail.classList.remove('on'),1400);kick()}
+ addEventListener('scroll',wake,{passive:true});addEventListener('resize',()=>{metrics();kick()},{passive:true});
+ th.addEventListener('pointerdown',e=>{drag=true;rail.classList.add('drag');off=e.clientY-th.getBoundingClientRect().top;th.setPointerCapture(e.pointerId);e.preventDefault();kick()});
+ th.addEventListener('pointermove',e=>{if(!drag)return;const y=clamp(e.clientY-rail.getBoundingClientRect().top-off,0,H-thH);scrollTo({top:y/(H-thH)*max,behavior:'instant'})});
+ const end=e=>{if(!drag)return;drag=false;rail.classList.remove('drag');wake()};th.addEventListener('pointerup',end);th.addEventListener('pointercancel',end);
+ rail.addEventListener('pointerdown',e=>{if(e.target===th)return;const y=clamp(e.clientY-rail.getBoundingClientRect().top-thH/2,0,H-thH);scrollTo({top:y/(H-thH)*max,behavior:reduce?'auto':'smooth'})});
+ metrics();sp.x=yFor();th.style.transform=`translateY(${sp.x}px)`;label();addEventListener('load',()=>{metrics();kick()});
+ if('ResizeObserver'in window)new ResizeObserver(()=>{metrics();kick()}).observe(document.body);
+})();
 })();
 </script></body></html>

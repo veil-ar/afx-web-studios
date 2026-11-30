@@ -1,62 +1,657 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Halo &amp; Rouge — Makeup artist, Liverpool (sample site)</title>
-<meta name="description" content="Bridal, editorial and event makeup in Liverpool. Sample design.">
-<meta property="og:type" content="website"><meta property="og:title" content="Halo &amp; Rouge — Makeup artist, Liverpool (sample site)"><meta property="og:description" content="Bridal, editorial and event makeup in Liverpool. Sample design."><meta property="og:locale" content="en_GB">
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Halo &amp; Rouge | Makeup artist in Liverpool (sample design)</title>
+<meta name="description" content="Halo &amp; Rouge is a fictional Liverpool makeup artist: bridal, editorial, glam, natural and prom looks, with a live look picker and a plan-my-day estimate. Sample design.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Halo &amp; Rouge | Makeup artist in Liverpool (sample design)">
+<meta property="og:description" content="Bridal, editorial, glam, natural and prom makeup in Liverpool. Sample design.">
+<meta property="og:locale" content="en_GB">
+<script>document.documentElement.className+=' js';setTimeout(function(){if(!window.__hr)document.documentElement.className+=' rescue'},3000)</script>
 <style>
-:root{--bg:#efe6dc;--ink:#2a1624;--mute:#6b5560;--a:#7a2e4d;--b:#e8c9b8;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 var(--sans);transition:background .5s}
-a{color:inherit}:focus-visible{outline:2px solid var(--a);outline-offset:3px}
-.w{max-width:70rem;margin:0 auto;padding:0 1.25rem}
-nav{display:flex;justify-content:space-between;padding:1.25rem 0;font-size:.9rem}nav b{font:italic 1.25rem var(--serif)}
-nav a{text-decoration:none;margin-left:1.25rem}
-h1{font:400 clamp(3rem,11vw,8rem)/.92 var(--serif);letter-spacing:-.04em;margin:2rem 0 1.5rem}
-h1 i{color:var(--a);transition:color .5s}
-.lede{max-width:38ch;color:var(--mute);font-size:1.15rem}
-.looks{margin:4rem 0;display:grid;grid-template-columns:1fr;gap:2rem;align-items:stretch}
-@media(min-width:48rem){.looks{grid-template-columns:1fr 1.2fr}}
-.pick{display:flex;flex-direction:column;border-top:1px solid #2a162433}
-.pick button{all:unset;cursor:pointer;display:flex;justify-content:space-between;padding:1.1rem 0;border-bottom:1px solid #2a162433;font:1.6rem var(--serif);min-height:3rem}
-.pick button:focus-visible{outline:2px solid var(--a);outline-offset:-2px}
-.pick button span{font:.85rem var(--sans);color:var(--mute);align-self:center}
-.pick button[aria-pressed=true]{color:var(--a);padding-left:.75rem}
-.card{min-height:22rem;padding:2rem;background:linear-gradient(160deg,var(--b),var(--bg) 85%);border:1px solid #2a162426;display:flex;flex-direction:column;justify-content:flex-end;transition:background .5s}
-.card h2{font:400 2.4rem/1 var(--serif);margin:0 0 .5rem}.card p{margin:.25rem 0;max-width:36ch}
-.sw{display:flex;gap:.5rem;margin-top:1rem}.sw i{width:2rem;height:2rem;border-radius:50%;display:block;border:1px solid #2a162433}
-section{padding:3rem 0;border-top:1px solid #2a162433}
-section h2.k{font:.8rem/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:400;margin:0 0 1.5rem}
-.rows{display:grid;gap:0}.rows div{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid #2a162426;font-size:1.1rem}
-.rows em{font:italic 1.1rem var(--serif);color:var(--a)}
-.cta{display:inline-block;background:var(--ink);color:var(--bg);padding:1rem 1.6rem;text-decoration:none;font-weight:600;margin-top:1.5rem;min-height:3rem}
-.cta:hover{background:var(--a)}
-footer{padding:2rem 0 3rem;color:var(--mute);font-size:.85rem}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head><body>
-<div class="w">
-<nav><b>Halo &amp; Rouge</b><div><a href="#looks">Looks</a><a href="#prices">Prices</a><a href="#book">Book</a></div></nav>
-<header><h1>Faces worth <i>looking at.</i></h1><p class="lede">Bridal, editorial and event makeup across Liverpool and Merseyside. Skin first, always.</p></header>
-<section id="looks" class="looks" style="border:0">
-<div class="pick" role="group" aria-label="Choose a look" id="pick"></div>
-<div class="card" id="card" aria-live="polite"></div>
-</section>
-<section id="prices"><h2 class="k">Prices</h2><div class="rows">
-<div>Bridal trial<em>£60</em></div><div>Bridal day (up to 3 hours)<em>from £180</em></div><div>Event or party glam<em>£55</em></div><div>Editorial / shoot (half day)<em>£220</em></div><div>Group bookings<em>quoted</em></div></div>
-<p style="color:var(--mute);margin-top:1rem">Travel within 15 miles of L1 included.</p></section>
-<section id="book"><h2 class="k">Book</h2><p style="font:2rem var(--serif);max-width:20ch;margin:0">Tell me the date, the occasion and the vibe.</p>
-<a class="cta" href="mailto:hello@example.com?subject=Booking%20enquiry">Email an enquiry</a> <a class="cta" style="background:none;color:var(--ink);border:1px solid var(--ink)" href="tel:+440000000000">Call or WhatsApp</a></section>
-<footer>Sample design: fictional business, placeholder contact details. Built as a portfolio piece.</footer>
+:root{
+--ink:#17120f;--cream:#f7f1e9;--cream2:#fff8f0;--mute:#4f453e;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+--sans:"Avenir Next","Helvetica Neue",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+--bg:#f1d3cf;--bg2:#e3b4ae;--tint:#f8e6e2;--hair:#4a2c24;--garment:#fbf3ea;--lip:#b8445c;--shadow:#dba79c;--blush:#ee9a9c;--brow:#5e4034;--hl:#fff1e0;--accent:#8a2b47;
+--pad:clamp(16px,4vw,56px);
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.55 var(--sans)}
+.wrap{overflow-x:clip;position:relative}
+h1,h2,h3,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--cream2)}
+.grain{position:relative;isolation:isolate}
+.grain::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:.11;pointer-events:none;z-index:1}
+.inw{max-width:1240px;margin:0 auto;padding-inline:var(--pad)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+em{font-style:italic}
+
+/* reveals */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease var(--d,0s),transform .95s cubic-bezier(.2,.9,.25,1.12) var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .cr{clip-path:inset(-8% 100% -12% -2%);transition:clip-path 1.15s cubic-bezier(.7,0,.2,1) var(--d,0s)}
+.js .cr.in{clip-path:inset(-8% -4% -12% -2%)}
+.rescue .rv,.rescue .cr{opacity:1!important;transform:none!important;clip-path:none!important}
+.px{transform:translate3d(0,var(--py,0px),0) rotate(var(--rot,0deg));will-change:transform}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;border-radius:999px;background:var(--accent);color:var(--cream2);border:2px solid var(--accent);font:600 15px/1 var(--sans);letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:transform .6s cubic-bezier(.34,1.56,.64,1),background-color .8s,border-color .8s,color .3s;will-change:transform}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.light{background:var(--cream2);color:var(--ink);border-color:var(--cream2)}
+.btn.line{background:transparent;color:var(--cream2);border-color:var(--cream2)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* nav + hero */
+.hero{position:relative;display:grid;grid-template-columns:1.08fr .92fr;min-height:780px;background:var(--cream)}
+.nav{position:absolute;top:0;left:0;right:0;z-index:6;display:flex;align-items:center;justify-content:space-between;padding:10px var(--pad)}
+.mark{font:italic 400 26px/1 var(--serif);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;letter-spacing:-.02em}
+.nav ul{display:flex;gap:4px}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font:600 14px var(--sans);letter-spacing:.03em}
+.nav ul a:hover{color:var(--accent)}
+.hl{position:relative;z-index:2;padding:118px var(--pad) 56px;display:flex;flex-direction:column;justify-content:center;gap:26px}
+h1{font:400 clamp(4rem,10.4vw,9.6rem)/.86 var(--serif);letter-spacing:-.035em}
+h1 span{display:block}
+h1 .l2{padding-left:.5em}
+h1 em{color:var(--accent);transition:color .8s}
+.pitch{max-width:34rem;font-size:1.12rem;color:var(--mute)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}
+.pick label{position:relative;cursor:pointer}
+.pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick span{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 18px 0 12px;border:1.5px solid var(--ink);border-radius:999px;font:600 14px var(--sans);transition:background-color .6s,color .3s,border-color .6s,transform .5s cubic-bezier(.34,1.56,.64,1)}
+.pick i{width:18px;height:18px;border-radius:50%;background:var(--dot);box-shadow:inset 0 0 0 1.5px rgba(23,18,15,.35)}
+.pick label:hover span{transform:translateY(-2px)}
+.pick input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--cream2)}
+.pick input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+.lookline{font:italic 400 clamp(1.25rem,2vw,1.6rem)/1.3 var(--serif);min-height:3.9em;max-width:32rem}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ring{position:absolute;left:-120px;bottom:60px;width:340px;height:340px;border-radius:50%;border:2px solid var(--accent);opacity:.35;z-index:0;transition:border-color .8s}
+
+.sw{position:relative;z-index:1;background:var(--tint);transition:background-color .9s;display:flex;align-items:flex-end;justify-content:center;padding:96px var(--pad) 0}
+.stage{position:relative;width:100%;max-width:560px;aspect-ratio:400/520}
+.arch{position:absolute;inset:0;border-radius:999px 999px 0 0;overflow:hidden;background:var(--bg);transition:background-color .9s}
+.arch svg.portrait{display:block;width:100%;height:100%}
+.cut{position:absolute;pointer-events:none;z-index:3}
+.cut.lip{left:-52px;bottom:70px;width:96px}
+.cut.pal{right:-26px;bottom:118px;width:170px}
+.cut.bdg{left:-34px;top:30px;width:148px;height:148px}
+.badge{display:block;width:100%;height:100%}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:4;background:var(--cream2);color:var(--ink);padding:8px 18px;border-radius:999px;font:600 13px/1.2 var(--sans);letter-spacing:.04em;white-space:nowrap;box-shadow:0 6px 18px rgba(23,18,15,.18)}
+.chip b{color:var(--accent);transition:color .8s}
+
+/* portrait fills */
+.c-bg{fill:var(--bg)}.c-bg2{fill:var(--bg2)}.c-hair{fill:var(--hair)}.c-gar{fill:var(--garment)}.c-lip{fill:var(--lip)}.c-shadow{fill:var(--shadow)}.c-blush{fill:var(--blush)}.c-hl{fill:var(--hl)}
+.s-brow{stroke:var(--brow)}.s-hl{stroke:var(--hl)}
+.c-bg,.c-bg2,.c-hair,.c-gar,.c-lip,.c-shadow,.c-blush,.c-hl{transition:fill .9s ease}
+.s-brow,.s-hl{transition:stroke .9s ease}
+.gs{transition:stop-color .9s ease}
+
+/* marquee */
+.mq{background:var(--ink);color:var(--cream);overflow:hidden;white-space:nowrap;padding:20px 0;position:relative;z-index:2}
+.mq-t{display:flex;width:max-content;animation:mq 70s linear infinite}
+.mq-s{display:flex;align-items:center;flex:none}
+.mq-s span{font:italic 400 clamp(2rem,4.4vw,3.5rem)/1.1 var(--serif);padding:0 .5em}
+.mq-s i{width:12px;height:12px;background:var(--bg);transform:rotate(45deg);flex:none;transition:background-color .9s}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* headings */
+.h2{font:400 clamp(2.9rem,7.2vw,6.6rem)/.92 var(--serif);letter-spacing:-.03em}
+.h2 em{color:var(--accent);transition:color .8s}
+.dark .h2 em{color:var(--bg)}
+
+/* lookbook */
+.looks{padding:clamp(72px,10vw,140px) 0 clamp(64px,8vw,110px)}
+.lk-head{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.lk-head p{color:var(--mute);max-width:26rem;justify-self:end}
+.book{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(10px,1.4vw,20px)}
+.pn{position:relative;overflow:hidden;background:var(--pb);min-height:440px;padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column;justify-content:flex-end;gap:10px}
+.pn:nth-child(1){grid-column:span 3}
+.pn:nth-child(2){grid-column:span 3;margin-top:72px}
+.pn:nth-child(3),.pn:nth-child(4),.pn:nth-child(5){grid-column:span 2}
+.pn:nth-child(4){margin-top:48px}
+.pn h3{font:400 clamp(2.6rem,4.6vw,4.2rem)/.95 var(--serif);letter-spacing:-.025em;position:relative;z-index:2}
+.pn p{position:relative;z-index:2;max-width:22rem;color:#2b221d}
+.pn .swatches{display:flex;gap:6px;position:relative;z-index:2}
+.pn .swatches i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1.5px rgba(23,18,15,.3)}
+.pn .btn{align-self:flex-start;margin-top:6px;background:var(--ink);border-color:var(--ink);position:relative;z-index:2}
+.art{position:absolute;pointer-events:none;z-index:1}
+.s1{background:var(--pc);width:min(300px,60%);aspect-ratio:1;top:-40px;right:-40px}
+.s2{width:min(150px,30%);aspect-ratio:1;top:60px;right:70px;border:3px solid var(--pd)}
+.pn:nth-child(1) .s1{border-radius:50%}
+.pn:nth-child(1) .s2{border-radius:50%}
+.pn:nth-child(2) .s1{border-radius:999px 999px 0 0;aspect-ratio:2/1;width:min(340px,70%);top:30px;right:-30px}
+.pn:nth-child(2) .s2{background:repeating-linear-gradient(90deg,var(--pd) 0 6px,transparent 6px 16px);border:0;border-radius:0;top:160px;right:30px;aspect-ratio:2/1}
+.pn:nth-child(3) .s1{border-radius:999px 999px 0 0;aspect-ratio:1/1.5;width:min(150px,55%);top:20px;right:30px}
+.pn:nth-child(3) .s2{background:var(--pd);border:0;border-radius:50%;width:56px;top:120px;right:140px}
+.pn:nth-child(4) .s1{border-radius:0 100% 0 100%;aspect-ratio:1;width:min(190px,62%);top:24px;right:24px}
+.pn:nth-child(4) .s2{border-radius:100% 0 100% 0;width:76px;top:150px;right:140px;border-width:2px}
+.pn:nth-child(5) .s1{clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);width:min(200px,64%);top:10px;right:20px}
+.pn:nth-child(5) .s2{background:var(--pd);border:0;border-radius:50%;width:42px;top:170px;right:150px}
+
+/* quote band */
+.band{background:var(--ink);color:var(--cream);padding:clamp(80px,11vw,160px) 0;position:relative;overflow:hidden}
+.band blockquote{margin:0;position:relative;z-index:2;max-width:15em;font:400 clamp(2.4rem,6vw,5.4rem)/1.02 var(--serif);letter-spacing:-.025em}
+.band blockquote em{color:var(--bg);transition:color .9s}
+.band .brush{position:absolute;right:calc(var(--pad) + 40px);top:50%;margin-top:-170px;width:70px;z-index:1}
+.band .lipb{position:absolute;right:calc(var(--pad) + 150px);top:50%;margin-top:-30px;width:92px;z-index:1}
+
+/* plan */
+.plan{padding:clamp(72px,10vw,140px) 0}
+.plan .inw{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(32px,6vw,96px);align-items:start}
+.plan-l p{margin-top:28px;color:var(--mute);max-width:26rem}
+.tool{background:var(--cream2);border:2px solid var(--ink);padding:clamp(20px,3vw,36px);box-shadow:12px 12px 0 var(--bg);transition:box-shadow .9s;display:grid;gap:22px}
+.tool .lab{font:600 13px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:8px}
+.tool select{width:100%;min-height:52px;padding:0 44px 0 16px;border:2px solid var(--ink);border-radius:0;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%2317120f' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 16px center;color:var(--ink);font:500 16px var(--sans);appearance:none;-webkit-appearance:none}
+.rowc{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.rowc .lab{margin:0}
+.stepper{display:inline-flex;align-items:center;border:2px solid var(--ink);background:#fff}
+.stepper button{width:48px;height:48px;border:0;background:transparent;color:var(--ink);font:500 24px/1 var(--sans);cursor:pointer;transition:background-color .2s}
+.stepper button:hover{background:var(--tint)}
+.stepper output{min-width:48px;text-align:center;font:400 28px/1 var(--serif)}
+.sw-btn{position:relative;width:76px;height:44px;border:2px solid var(--ink);border-radius:999px;background:#fff;cursor:pointer;padding:0;transition:background-color .4s}
+.sw-btn::after{content:"";position:absolute;top:5px;left:5px;width:30px;height:30px;border-radius:50%;background:var(--ink);transition:transform .55s cubic-bezier(.34,1.56,.64,1)}
+.sw-btn[aria-checked=true]{background:var(--accent);border-color:var(--accent)}
+.sw-btn[aria-checked=true]::after{transform:translateX(32px);background:var(--cream2)}
+.out{border-top:2px solid var(--ink);padding-top:20px}
+.from{font:italic 400 1.2rem var(--serif)}
+.from b{font:400 clamp(3.4rem,6vw,5rem)/1 var(--serif);font-style:normal;letter-spacing:-.03em;color:var(--accent);transition:color .8s;margin-left:.15em}
+.out ul{margin:12px 0}
+.out li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px dotted rgba(23,18,15,.5);font-size:.95rem}
+.out li b{font-weight:600}
+.out .note{font-size:.88rem;color:var(--mute)}
+
+/* menu */
+.menu{background:var(--tint);transition:background-color .9s;padding:clamp(72px,10vw,140px) 0;position:relative;overflow:hidden}
+.menu .inw{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:start;position:relative;z-index:2}
+.menu-l p{margin-top:24px;color:var(--mute);max-width:22rem}
+.mgroup+.mgroup{margin-top:44px}
+.mgroup h3{font:italic 400 1.9rem/1 var(--serif);margin-bottom:10px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.mgroup li{display:flex;align-items:baseline;gap:12px;padding:11px 0}
+.mgroup li i{flex:1;border-bottom:2px dotted rgba(23,18,15,.45);transform:translateY(-4px);min-width:16px}
+.mgroup li span{font-size:1.05rem}
+.mgroup li small{display:block;color:var(--mute);font-size:.85rem}
+.mgroup li b{font:400 1.8rem/1 var(--serif);white-space:nowrap}
+.menu .ghostc{position:absolute;right:-90px;top:-70px;width:300px;aspect-ratio:1;border-radius:50%;background:var(--bg);opacity:.7;z-index:1;transition:background-color .9s}
+
+/* reviews */
+.rev{padding:clamp(72px,10vw,140px) 0}
+.rev-box{position:relative;border:2px dashed var(--ink);padding:clamp(28px,5vw,72px);display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,4vw,56px);align-items:start;background:var(--cream2)}
+.rev-box .q{font:400 clamp(8rem,16vw,15rem)/.7 var(--serif);color:var(--bg2);transition:color .9s;user-select:none}
+.rev-box p{margin-top:22px;max-width:36rem;color:var(--mute)}
+.rev-box p+p{margin-top:12px}
+.rev-box .fields{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.rev-box .fields span{border:1.5px dashed var(--ink);padding:6px 14px;font:600 13px var(--sans);letter-spacing:.03em}
+
+/* booking */
+.book-s{background:var(--accent);color:var(--cream2);transition:background-color .9s;padding:clamp(80px,11vw,160px) 0;position:relative;overflow:hidden}
+.book-s .inw{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,80px);align-items:end;position:relative;z-index:2}
+.book-s .h2 em{color:var(--cream2);text-decoration:underline;text-decoration-thickness:.05em;text-underline-offset:.12em}
+.book-r{display:grid;gap:18px}
+.book-r p{max-width:26rem}
+.book-r .acts{display:flex;flex-wrap:wrap;gap:12px}
+.book-r small{font-size:.9rem;opacity:.95}
+.book-s .brush{position:absolute;right:6%;top:-30px;width:56px;z-index:1;opacity:.95}
+
+footer{background:var(--ink);color:var(--cream);padding:34px var(--pad);text-align:center;font-size:.92rem}
+
+/* responsive */
+@media (max-width:899px){
+.hero{grid-template-columns:1fr;min-height:0}
+.hl{padding-top:92px;padding-bottom:36px}
+.sw{padding-top:70px}
+.stage{max-width:440px}
+.cut.lip{left:-8px;width:76px}.cut.pal{right:-8px;width:130px}.cut.bdg{left:-8px;top:10px;width:112px;height:112px}
+.lk-head,.plan .inw,.menu .inw,.book-s .inw,.rev-box{grid-template-columns:1fr}
+.lk-head p{justify-self:start}
+.book{grid-template-columns:1fr}
+.pn:nth-child(n){grid-column:auto;margin-top:0;min-height:360px}
+.band .brush,.band .lipb{display:none}
+.rev-box .q{line-height:.5;height:.5em}
+.ring{display:none}
+}
+@media (max-width:420px){
+.nav ul a{padding:0 8px;font-size:13px}
+.chip{font-size:12px;padding:8px 14px}
+.mgroup li b{font-size:1.5rem}
+}
+
+@media (prefers-reduced-motion:reduce){
+.js .rv{opacity:1;transform:none;transition:none}
+.js .cr{clip-path:none;transition:none}
+.mq-t,.spin{animation:none}
+.mq-t{flex-wrap:wrap;width:auto}
+.mq-s{flex-wrap:wrap}
+.mq-s[aria-hidden=true]{display:none}
+.mq{white-space:normal}
+.px{transform:rotate(var(--rot,0deg));will-change:auto}
+.btn,.pick span,.sw-btn::after{transition:none}
+*{scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#f3dc9a"/><stop offset=".45" stop-color="#c79a3a"/><stop offset=".6" stop-color="#f6e3a8"/><stop offset="1" stop-color="#9c7122"/></linearGradient>
+<linearGradient id="gloss" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".3" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+</svg>
+<div class="wrap">
+
+<header class="hero grain" id="top">
+<nav class="nav" aria-label="Main">
+<a class="mark" href="#top" aria-label="Halo and Rouge, back to top">H&amp;R</a>
+<ul><li><a href="#looks">Looks</a></li><li><a href="#plan">Plan</a></li><li><a href="#menu">Prices</a></li><li><a href="#book">Book</a></li></ul>
+</nav>
+<div class="ring px" data-sp="-.06" aria-hidden="true"></div>
+<div class="hl">
+<h1 class="cr"><span class="l1">Halo</span><span class="l2">&amp; <em>Rouge</em></span></h1>
+<p class="pitch rv" style="--d:.15s">Makeup artistry across Liverpool and Merseyside. Five signature looks, one rule: skin first, colour second, nothing that will not last until the last song.</p>
+<fieldset class="pick rv" style="--d:.25s" id="pick">
+<legend class="vh">Choose a look to try on the portrait</legend>
+<label><input type="radio" name="look" value="0" checked><span><i style="--dot:#b8445c"></i>Bridal</span></label>
+<label><input type="radio" name="look" value="1"><span><i style="--dot:#d6312b"></i>Editorial</span></label>
+<label><input type="radio" name="look" value="2"><span><i style="--dot:#8e1f33"></i>Glam</span></label>
+<label><input type="radio" name="look" value="3"><span><i style="--dot:#c8806b"></i>Natural</span></label>
+<label><input type="radio" name="look" value="4"><span><i style="--dot:#bf2f8a"></i>Prom</span></label>
+</fieldset>
+<p class="lookline rv" style="--d:.3s" id="line" aria-live="polite">Soft rose lip, champagne lid, skin that photographs like skin.</p>
+<div class="ctas rv" style="--d:.35s">
+<a class="btn mag" href="#plan">Plan my day</a>
+<a class="btn ghost mag" href="#book">Book a date</a>
 </div>
+</div>
+
+<div class="sw">
+<div class="stage">
+<div class="arch">
+<svg class="portrait" id="portrait" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stylised illustration of a woman with closed eyes wearing the Bridal look: soft rose lips, champagne eyeshadow, peach blush, against a blush-pink background.">
+<defs>
+<radialGradient id="gb"><stop class="gs" offset="0" style="stop-color:var(--blush)" stop-opacity=".85"/><stop class="gs" offset="1" style="stop-color:var(--blush)" stop-opacity="0"/></radialGradient>
+<radialGradient id="gh"><stop class="gs" offset="0" style="stop-color:var(--hl)" stop-opacity=".9"/><stop class="gs" offset="1" style="stop-color:var(--hl)" stop-opacity="0"/></radialGradient>
+<clipPath id="fc"><path d="M200 130C140 130 128 200 134 255C140 315 165 365 200 372C235 365 260 315 266 255C272 200 260 130 200 130Z"/></clipPath>
+</defs>
+<rect class="c-bg" width="400" height="520"/>
+<circle cx="200" cy="250" r="172" fill="#fff" opacity=".28"/>
+<circle cx="200" cy="250" r="196" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+<path class="c-bg2" d="M0 410Q200 366 400 410V520H0Z"/>
+<path class="c-hair" d="M200 92C120 92 98 170 104 260C108 340 90 420 74 520H326C310 420 292 340 296 260C302 170 280 92 200 92Z"/>
+<path d="M172 350V440H228V350Z" fill="#d6a07f"/>
+<path class="c-gar" d="M30 520C50 460 128 434 172 418Q200 448 228 418C272 434 350 460 370 520Z"/>
+<path d="M60 520C80 472 130 452 168 440" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="200" cy="374" rx="42" ry="15" fill="#a96a4c" opacity=".3"/>
+<path d="M200 130C140 130 128 200 134 255C140 315 165 365 200 372C235 365 260 315 266 255C272 200 260 130 200 130Z" fill="#e8bb9d"/>
+<g clip-path="url(#fc)">
+<path d="M200 130C260 130 272 200 266 255C260 315 235 365 200 372C225 330 232 270 228 215C226 170 215 145 200 130Z" fill="#a96a4c" opacity=".16"/>
+<ellipse id="blL" cx="156" cy="290" rx="34" ry="22" fill="url(#gb)"/>
+<ellipse id="blR" cx="244" cy="290" rx="34" ry="22" fill="url(#gb)"/>
+<ellipse cx="152" cy="262" rx="22" ry="9" fill="url(#gh)" transform="rotate(-18 152 262)"/>
+<ellipse cx="248" cy="262" rx="22" ry="9" fill="url(#gh)" transform="rotate(18 248 262)"/>
+<ellipse cx="200" cy="360" rx="14" ry="6" fill="url(#gh)"/>
+</g>
+<path d="M200 240C196 268 193 284 186 292Q200 300 214 292" fill="none" stroke="#a96a4c" stroke-opacity=".5" stroke-width="2.5" stroke-linecap="round"/>
+<path class="s-hl" d="M203 246V282" fill="none" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+<path id="eyeL" class="c-shadow" d=""/>
+<path id="eyeR" class="c-shadow" d=""/>
+<ellipse class="c-hl" cx="170" cy="224" rx="9" ry="4" opacity=".7"/>
+<ellipse class="c-hl" cx="230" cy="224" rx="9" ry="4" opacity=".7"/>
+<path id="lashL" d="" fill="none" stroke="#17120f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="lashR" d="" fill="none" stroke="#17120f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="lipU" class="c-lip" d=""/>
+<path id="lipL" class="c-lip" d=""/>
+<path id="lipLine" d="" fill="none" stroke="#17120f" stroke-opacity=".28" stroke-width="1.6" stroke-linecap="round"/>
+<ellipse id="gl1" cx="190" cy="340" rx="9" ry="2.6" fill="#fff" opacity=".5"/>
+<ellipse cx="200" cy="311" rx="9" ry="2.2" class="c-hl" opacity=".6"/>
+<path id="browL" class="s-brow" d="" fill="none" stroke-width="7" stroke-linecap="round"/>
+<path id="browR" class="s-brow" d="" fill="none" stroke-width="7" stroke-linecap="round"/>
+<path class="c-hair" d="M168 100C120 120 118 200 128 262C138 200 150 160 190 128Z"/>
+<path class="c-hair" d="M168 100C230 100 276 140 272 262C262 190 240 150 190 128Z"/>
+<path class="s-hl" d="M148 132C134 162 130 200 134 236" fill="none" stroke-width="3" stroke-linecap="round" opacity=".28"/>
+<g>
+<path d="M139 296V318" stroke="url(#gold)" stroke-width="2"/><circle cx="139" cy="324" r="7" fill="url(#gold)"/><circle cx="137" cy="322" r="2" fill="#fff" opacity=".8"/>
+<path d="M261 296V318" stroke="url(#gold)" stroke-width="2"/><circle cx="261" cy="324" r="7" fill="url(#gold)"/><circle cx="259" cy="322" r="2" fill="#fff" opacity=".8"/>
+</g>
+</svg>
+</div>
+<svg class="cut bdg px" data-sp=".05" style="--rot:0deg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+<circle cx="100" cy="100" r="100" fill="#17120f"/>
+<g class="spin"><path id="circ" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0" fill="none"/>
+<text font-family="Iowan Old Style,Palatino,Georgia,serif" font-style="italic" font-size="17" fill="#f7f1e9"><textPath href="#circ" textLength="448" lengthAdjust="spacing">Bridal · Editorial · Glam · Natural · Prom ·</textPath></text></g>
+<circle class="c-bg" cx="100" cy="100" r="40"/>
+<text x="100" y="111" text-anchor="middle" font-family="Iowan Old Style,Palatino,Georgia,serif" font-style="italic" font-size="32" fill="#17120f">H&amp;R</text>
+</svg>
+<svg class="cut lip px" data-sp=".09" style="--rot:-12deg" viewBox="0 0 80 240" aria-hidden="true" focusable="false">
+<path class="c-lip" d="M22 104V60Q22 40 50 10Q58 28 58 60V104Z"/>
+<path d="M28 100V64Q28 50 40 34" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+<rect x="18" y="104" width="44" height="22" fill="url(#gold)"/>
+<rect x="16" y="126" width="48" height="98" rx="3" fill="#17120f"/>
+<rect x="16" y="190" width="48" height="7" fill="url(#gold)"/>
+<rect x="22" y="130" width="7" height="90" fill="#fff" opacity=".2"/>
+</svg>
+<svg class="cut pal px" data-sp="-.07" style="--rot:8deg" viewBox="0 0 220 160" aria-hidden="true" focusable="false">
+<rect width="220" height="160" rx="14" fill="#1d1613"/>
+<rect x="14" y="12" width="192" height="58" rx="6" fill="#cfd6d8"/>
+<path d="M40 12H78L46 70H14V50Z" fill="#fff" opacity=".5"/><path d="M96 12H112L80 70H64Z" fill="#fff" opacity=".35"/>
+<circle class="c-shadow" cx="38" cy="112" r="21"/><circle class="c-blush" cx="86" cy="112" r="21"/><circle class="c-hl" cx="134" cy="112" r="21"/><circle class="c-lip" cx="182" cy="112" r="21"/>
+<ellipse cx="31" cy="104" rx="8" ry="4" fill="#fff" opacity=".4" transform="rotate(-30 31 104)"/><ellipse cx="79" cy="104" rx="8" ry="4" fill="#fff" opacity=".4" transform="rotate(-30 79 104)"/><ellipse cx="127" cy="104" rx="8" ry="4" fill="#fff" opacity=".4" transform="rotate(-30 127 104)"/><ellipse cx="175" cy="104" rx="8" ry="4" fill="#fff" opacity=".4" transform="rotate(-30 175 104)"/>
+</svg>
+<p class="chip">Now wearing <b id="now">Bridal</b></p>
+</div>
+</div>
+</header>
+
+<div class="mq" aria-label="Looks offered: Bridal, Editorial, Glam, Natural, Prom">
+<div class="mq-t">
+<div class="mq-s"><span>Bridal</span><i></i><span>Editorial</span><i></i><span>Glam</span><i></i><span>Natural</span><i></i><span>Prom</span><i></i><span>Skin first</span><i></i><span>Trial runs</span><i></i><span>Liverpool and Merseyside</span><i></i></div>
+<div class="mq-s" aria-hidden="true"><span>Bridal</span><i></i><span>Editorial</span><i></i><span>Glam</span><i></i><span>Natural</span><i></i><span>Prom</span><i></i><span>Skin first</span><i></i><span>Trial runs</span><i></i><span>Liverpool and Merseyside</span><i></i></div>
+</div>
+</div>
+
+<main>
+<section class="looks" id="looks" aria-labelledby="h-looks">
+<div class="inw">
+<div class="lk-head">
+<h2 class="h2 cr" id="h-looks">The <em>lookbook</em></h2>
+<p class="rv">Five starting points, each with its own palette. Pick one to put it on the portrait at the top of the page, then we tailor it to you.</p>
+</div>
+<div class="book">
+<article class="pn" style="--pb:#f1d3cf;--pc:#e3b4ae;--pd:#b8445c">
+<i class="art s1 px" data-sp=".1"></i><i class="art s2 px" data-sp="-.08"></i>
+<h3>Bridal</h3><p>Skin-led base and a trial beforehand, so nothing is a surprise on the day.</p>
+<div class="swatches" aria-hidden="true"><i style="background:#b8445c"></i><i style="background:#dba79c"></i><i style="background:#ee9a9c"></i><i style="background:#fff1e0"></i></div>
+<button class="btn mag wear" type="button" data-i="0" aria-label="Wear the Bridal look">Wear this look</button>
+</article>
+<article class="pn" style="--pb:#a9d6c8;--pc:#6fb3a0;--pd:#17120f">
+<i class="art s1 px" data-sp=".08"></i><i class="art s2 px" data-sp="-.1"></i>
+<h3>Editorial</h3><p>Graphic, precise and a little strange. Bold colour for shoots and lookbooks.</p>
+<div class="swatches" aria-hidden="true"><i style="background:#d6312b"></i><i style="background:#f0c63c"></i><i style="background:#e68a6a"></i><i style="background:#f4ffe9"></i></div>
+<button class="btn mag wear" type="button" data-i="1" aria-label="Wear the Editorial look">Wear this look</button>
+</article>
+<article class="pn" style="--pb:#ecb784;--pc:#d3874c;--pd:#8e1f33">
+<i class="art s1 px" data-sp=".12"></i><i class="art s2 px" data-sp="-.06"></i>
+<h3>Glam</h3><p>Sculpted skin, a statement lip, set to survive the dance floor.</p>
+<div class="swatches" aria-hidden="true"><i style="background:#8e1f33"></i><i style="background:#6a3418"></i><i style="background:#c9663a"></i><i style="background:#ffe6b3"></i></div>
+<button class="btn mag wear" type="button" data-i="2" aria-label="Wear the Glam look">Wear this look</button>
+</article>
+<article class="pn" style="--pb:#e6ddc2;--pc:#cbbf9a;--pd:#4a5a38">
+<i class="art s1 px" data-sp=".07"></i><i class="art s2 px" data-sp="-.1"></i>
+<h3>Natural</h3><p>Barely-there coverage that evens skin tone and lifts the eyes.</p>
+<div class="swatches" aria-hidden="true"><i style="background:#c8806b"></i><i style="background:#cdb48f"></i><i style="background:#e2a58a"></i><i style="background:#fffbe8"></i></div>
+<button class="btn mag wear" type="button" data-i="3" aria-label="Wear the Natural look">Wear this look</button>
+</article>
+<article class="pn" style="--pb:#d4c6ee;--pc:#a893d6;--pd:#5b3a86">
+<i class="art s1 px" data-sp=".1"></i><i class="art s2 px" data-sp="-.08"></i>
+<h3>Prom</h3><p>Fun, fresh and photo-proof, with a patch test and a touch-up plan.</p>
+<div class="swatches" aria-hidden="true"><i style="background:#bf2f8a"></i><i style="background:#8d6dcc"></i><i style="background:#e68cbf"></i><i style="background:#f6ecff"></i></div>
+<button class="btn mag wear" type="button" data-i="4" aria-label="Wear the Prom look">Wear this look</button>
+</article>
+</div>
+</div>
+</section>
+
+<section class="band dark grain" aria-label="Philosophy">
+<div class="inw">
+<blockquote class="cr">Skin first. <em>Colour second.</em> Nothing that will not last until the last song.</blockquote>
+</div>
+<svg class="brush px" data-sp="-.1" style="--rot:14deg" viewBox="0 0 60 260" aria-hidden="true" focusable="false">
+<path d="M22 86Q12 40 30 4Q48 40 38 86Z" class="c-blush"/>
+<path d="M30 4Q40 40 34 86H38Q48 40 30 4Z" fill="#17120f" opacity=".2"/>
+<rect x="21" y="84" width="18" height="30" fill="url(#gold)"/>
+<path d="M24 114H36L33 248Q30 258 27 248Z" fill="#2a211c"/>
+<path d="M27 118L28.5 240" stroke="#fff" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+</svg>
+<svg class="lipb px" data-sp=".07" style="--rot:20deg" viewBox="0 0 80 240" aria-hidden="true" focusable="false">
+<path class="c-lip" d="M22 104V60Q22 40 50 10Q58 28 58 60V104Z"/>
+<path d="M28 100V64Q28 50 40 34" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+<rect x="18" y="104" width="44" height="22" fill="url(#gold)"/>
+<rect x="16" y="126" width="48" height="98" rx="3" fill="#2a211c"/>
+<rect x="16" y="190" width="48" height="7" fill="url(#gold)"/>
+<rect x="22" y="130" width="7" height="90" fill="#fff" opacity=".2"/>
+</svg>
+</section>
+
+<section class="plan" id="plan" aria-labelledby="h-plan">
+<div class="inw">
+<div class="plan-l">
+<h2 class="h2 cr" id="h-plan">Plan <em>my day</em></h2>
+<p class="rv">Tell me what you are celebrating and how many faces need doing. You get a friendly starting estimate, and one tap turns it into an email. Nothing is sent from this page.</p>
+</div>
+<form class="tool rv" id="tool" onsubmit="return false" aria-label="Plan my day estimate">
+<div>
+<label class="lab" for="occ">Occasion</label>
+<select id="occ">
+<option value="bridal">Wedding morning (Bridal)</option>
+<option value="editorial">Shoot or lookbook (Editorial)</option>
+<option value="glam">Party or event (Glam)</option>
+<option value="natural">Everyday or graduation (Natural)</option>
+<option value="prom">Prom night (Prom)</option>
+</select>
+</div>
+<div class="rowc">
+<span class="lab" id="ppl-l">People</span>
+<div class="stepper" role="group" aria-labelledby="ppl-l">
+<button type="button" id="minus" aria-label="Fewer people">&minus;</button>
+<output id="ppl" aria-live="polite">1</output>
+<button type="button" id="plus" aria-label="More people">+</button>
+</div>
+</div>
+<div class="rowc">
+<span class="lab" id="tr-l">Trial needed</span>
+<button type="button" class="sw-btn" id="trial" role="switch" aria-checked="false" aria-labelledby="tr-l"></button>
+</div>
+<div class="out" aria-live="polite">
+<p class="from">from<b id="tot">£180</b></p>
+<ul id="brk"></ul>
+<p class="note" id="note"></p>
+</div>
+<a class="btn mag" id="mail" href="mailto:hello@example.com?subject=Plan%20my%20day">Email this plan</a>
+</form>
+</div>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="h-menu">
+<div class="ghostc px" data-sp=".08" aria-hidden="true"></div>
+<div class="inw">
+<div class="menu-l">
+<h2 class="h2 cr" id="h-menu">The <em>menu</em></h2>
+<p class="rv">Sample prices. Travel within 15 miles of L1 is included, and every booking starts with a short chat about your skin and your plans.</p>
+</div>
+<div>
+<div class="mgroup rv">
+<h3>Weddings</h3>
+<ul>
+<li><span>Bridal trial</span><i></i><b>£60</b></li>
+<li><span>Bridal day<small>Up to 3 hours</small></span><i></i><b>from £180</b></li>
+<li><span>Each extra wedding-party member</span><i></i><b>£75</b></li>
+</ul>
+</div>
+<div class="mgroup rv">
+<h3>Events</h3>
+<ul>
+<li><span>Event or party glam</span><i></i><b>£55</b></li>
+<li><span>Prom</span><i></i><b>£50</b></li>
+<li><span>Natural, everyday or graduation</span><i></i><b>£50</b></li>
+<li><span>Trial look<small>Events, prom and everyday</small></span><i></i><b>£25 to £30</b></li>
+</ul>
+</div>
+<div class="mgroup rv">
+<h3>Shoots and groups</h3>
+<ul>
+<li><span>Editorial or shoot<small>Half day</small></span><i></i><b>£220</b></li>
+<li><span>Each extra model on set</span><i></i><b>£90</b></li>
+<li><span>Group bookings of six or more</span><i></i><b>quoted</b></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="rev" aria-labelledby="h-rev">
+<div class="inw">
+<div class="rev-box rv">
+<span class="q" aria-hidden="true">&ldquo;</span>
+<div>
+<h2 class="h2 cr" id="h-rev">Your reviews <em>go here</em></h2>
+<p>This block is held for real client words, shared with permission. Nothing on this page is invented, so there are no made-up testimonials.</p>
+<p>When the studio swaps in the real business, each review would carry:</p>
+<div class="fields" aria-label="Fields for each review"><span>Client first name</span><span>Occasion</span><span>Date</span><span>Photo credit</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="book-s dark grain" id="book" aria-labelledby="h-book">
+<svg class="brush px" data-sp="-.08" style="--rot:-18deg" viewBox="0 0 60 260" aria-hidden="true" focusable="false">
+<path d="M22 86Q12 40 30 4Q48 40 38 86Z" fill="#f7f1e9"/>
+<rect x="21" y="84" width="18" height="30" fill="url(#gold)"/>
+<path d="M24 114H36L33 248Q30 258 27 248Z" fill="#17120f"/>
+</svg>
+<div class="inw">
+<h2 class="h2 cr" id="h-book">Tell me the date, the occasion and <em>the vibe.</em></h2>
+<div class="book-r rv">
+<p>Email is best for dates and details. For anything urgent, call or message.</p>
+<div class="acts">
+<a class="btn light mag" href="mailto:hello@example.com?subject=Booking%20enquiry">Email an enquiry</a>
+<a class="btn line mag" href="tel:+440000000000">Call or WhatsApp</a>
+</div>
+<small>Placeholder contact details. Covering Liverpool and Merseyside, travel within 15 miles of L1 included.</small>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="dark">Sample design: fictional business, placeholder contact details. Built as a portfolio piece.</footer>
+</div>
+
 <script>
-const L=[
-{n:"Bridal",t:"Soft, long-wear, camera-ready",d:"Skin-led base and a trial beforehand so nothing is a surprise on the day.",a:"#7a2e4d",b:"#e8c9b8",s:["#f0d5c4","#c98a8a","#7a2e4d"]},
-{n:"Editorial",t:"Graphic, precise, a bit strange",d:"Bold colour and clean lines for shoots, lookbooks and portfolios.",a:"#1f4d46",b:"#c6d9c3",s:["#c6d9c3","#2f7a6d","#1f4d46"]},
-{n:"Glam",t:"Full evening glamour",d:"Sculpted skin, a statement eye or lip, set to last until the last song.",a:"#8a3a12",b:"#f0c9a0",s:["#f0c9a0","#c4622d","#8a3a12"]},
-{n:"Natural",t:"You, on a very good day",d:"Barely-there coverage that evens skin tone and lifts the eyes.",a:"#4a5a38",b:"#e3dcc0",s:["#e3dcc0","#9aa86f","#4a5a38"]},
-{n:"Prom",t:"Fun, fresh, photo-proof",d:"Age-appropriate looks with a patch test and a plan for touch-ups.",a:"#5b3a86",b:"#d9cdee",s:["#d9cdee","#9a7bc9","#5b3a86"]}];
-const P=document.getElementById("pick"),C=document.getElementById("card"),r=document.documentElement.style;
-P.innerHTML=L.map((l,i)=>`<button type="button" aria-pressed="false" data-i="${i}">${l.n}<span>${l.t}</span></button>`).join("");
-function show(i){const l=L[i];r.setProperty("--a",l.a);r.setProperty("--b",l.b);
- [...P.children].forEach((b,j)=>b.setAttribute("aria-pressed",j===i));
- C.innerHTML=`<h2>${l.n}</h2><p>${l.t}.</p><p style="color:var(--mute)">${l.d}</p><div class="sw">${l.s.map(c=>`<i style="background:${c}"></i>`).join("")}</div>`}
-P.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)});show(0);
-</script></body></html>
+(function(){
+window.__hr=1;
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var root=document.documentElement,reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+
+/* palettes: bg bg2 tint hair garment lip shadow blush brow hl accent */
+var K=['bg','bg2','tint','hair','garment','lip','shadow','blush','brow','hl','accent'];
+function P(a){var o={};K.forEach(function(k,i){o[k]=a[i]});return o}
+var LOOKS=[
+{id:'bridal',n:'Bridal',line:'Soft rose lip, champagne lid, skin that photographs like skin.',w:['soft rose lips','champagne eyeshadow','peach blush','blush-pink'],m:{lipF:1,wing:2,arch:4,bl:1},
+ c:P(['#f1d3cf','#e3b4ae','#f8e6e2','#4a2c24','#fbf3ea','#b8445c','#dba79c','#ee9a9c','#5e4034','#fff1e0','#8a2b47'])},
+{id:'editorial',n:'Editorial',line:'Graphic red mouth, one bold lid, nothing blended away.',w:['a graphic red lip','bold yellow eyeshadow','a coral flush','mint-green'],m:{lipF:1.05,wing:10,arch:0,bl:.6},
+ c:P(['#a9d6c8','#6fb3a0','#d3ebe3','#16110f','#17120f','#d6312b','#f0c63c','#e68a6a','#17120f','#f4ffe9','#0f4f45'])},
+{id:'glam',n:'Glam',line:'Bronze smoke, claret lip and a highlight you can see from the dance floor.',w:['a claret lip','bronze smoky eyeshadow','a terracotta flush','warm apricot'],m:{lipF:1.3,wing:8,arch:8,bl:1.1},
+ c:P(['#ecb784','#d3874c','#f6d9bb','#2a1410','#4a1424','#8e1f33','#6a3418','#c9663a','#2a1410','#ffe6b3','#8a3a12'])},
+{id:'natural',n:'Natural',line:'Barely-there tint, brushed brows: you, on a very good day.',w:['a soft nude-rose lip','sand eyeshadow','a warm peach flush','oat-coloured'],m:{lipF:.85,wing:0,arch:3,bl:1.2},
+ c:P(['#e6ddc2','#cbbf9a','#f1ecd9','#6b4a30','#c9bf9d','#c8806b','#cdb48f','#e2a58a','#6b4a30','#fffbe8','#4a5a38'])},
+{id:'prom',n:'Prom',line:'Orchid lid, berry lip, fresh enough for a six o’clock photo and the last dance.',w:['a berry lip','orchid eyeshadow','a pink flush','lilac'],m:{lipF:1.1,wing:5,arch:6,bl:1},
+ c:P(['#d4c6ee','#a893d6','#e9e1f7','#20142b','#f4effc','#bf2f8a','#8d6dcc','#e68cbf','#20142b','#f6ecff','#5b3a86'])}
+];
+var radios=$$('#pick input'),line=$('#line'),now=$('#now'),svg=$('#portrait'),occ=$('#occ');
+var M={lipF:1,wing:2,arch:4,bl:1},raf=0,idx=0;
+
+function A(id,d){$('#'+id).setAttribute('d',d)}
+function paint(){
+ var f=M.lipF,w=34,u=12*f,l=16*f,y=330,c=200,r=function(n){return Math.round(n*10)/10};
+ A('lipU','M'+(c-w)+' '+y+'C'+r(c-w*.55)+' '+r(y-u*.6)+' '+r(c-w*.3)+' '+r(y-u)+' '+c+' '+r(y-u*.55)+'C'+r(c+w*.3)+' '+r(y-u)+' '+r(c+w*.55)+' '+r(y-u*.6)+' '+(c+w)+' '+y+'C'+r(c+w*.5)+' '+(y+2)+' '+r(c-w*.5)+' '+(y+2)+' '+(c-w)+' '+y+'Z');
+ A('lipL','M'+(c-w)+' '+y+'C'+r(c-w*.5)+' '+(y+2)+' '+r(c+w*.5)+' '+(y+2)+' '+(c+w)+' '+y+'C'+r(c+w*.6)+' '+r(y+l*1.2)+' '+r(c-w*.6)+' '+r(y+l*1.2)+' '+(c-w)+' '+y+'Z');
+ A('lipLine','M'+(c-w+3)+' '+y+'Q'+c+' '+(y+4)+' '+(c+w-3)+' '+y);
+ var g=$('#gl1');g.setAttribute('cy',r(y+l*.5));
+ [['L',0],['R',1]].forEach(function(p){
+  var m=p[1],X=function(x){return m?400-x:x},wg=M.wing;
+  A('eye'+p[0],'M'+r(X(146-wg))+' '+r(232-wg*.7)+'C'+X(152)+' 202 '+X(184)+' 200 '+X(190)+' 232Q'+X(168)+' 250 '+X(146)+' 232Z');
+  A('lash'+p[0],'M'+r(X(146-wg))+' '+r(232-wg*.7)+'L'+X(146)+' 232Q'+X(168)+' 250 '+X(190)+' 232');
+  A('brow'+p[0],'M'+X(138)+' 204Q'+X(164)+' '+r(186-M.arch)+' '+X(194)+' 196');
+  var b=$('#bl'+p[0]);b.setAttribute('rx',r(34*M.bl));b.setAttribute('ry',r(22*M.bl));
+ });
+}
+function back(p){var c1=1.2,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)}
+function morph(t,instant){
+ cancelAnimationFrame(raf);
+ if(instant||reduce.matches){for(var k in t)M[k]=t[k];paint();return}
+ var f={},t0=performance.now(),D=950,k;for(k in M)f[k]=M[k];
+ (function step(n){var p=Math.min(1,(n-t0)/D),e=back(p),k;for(k in t)M[k]=f[k]+(t[k]-f[k])*e;paint();if(p<1)raf=requestAnimationFrame(step)})(t0);
+}
+function setLook(i,instant){
+ idx=i;var L=LOOKS[i],st=root.style;
+ for(var k in L.c)st.setProperty('--'+k,L.c[k]);
+ radios[i].checked=true;
+ line.textContent=L.line;now.textContent=L.n;
+ svg.setAttribute('aria-label','Stylised illustration of a woman with closed eyes wearing the '+L.n+' look: '+L.w[0]+', '+L.w[1]+', '+L.w[2]+', against a '+L.w[3]+' background.');
+ morph(L.m,instant);
+ occ.value=L.id;calc();
+}
+radios.forEach(function(r,i){r.addEventListener('change',function(){setLook(i)})});
+$$('.wear').forEach(function(b){b.addEventListener('click',function(){
+ setLook(+b.getAttribute('data-i'));
+ window.scrollTo({top:0,behavior:reduce.matches?'auto':'smooth'});
+})});
+
+/* plan my day */
+var PL={bridal:[180,75,60],editorial:[220,90,40],glam:[55,55,30],natural:[50,50,25],prom:[50,50,25]};
+var ppl=$('#ppl'),trial=$('#trial'),tot=$('#tot'),brk=$('#brk'),note=$('#note'),mail=$('#mail'),n=1;
+function calc(){
+ var id=occ.value,p=PL[id],tr=trial.getAttribute('aria-checked')==='true',make=p[0]+p[1]*(n-1),total=make+(tr?p[2]:0);
+ var who=n+(n===1?' person':' people'),rows=[['Makeup for '+who,'£'+make]];
+ if(tr)rows.push(['Trial look','£'+p[2]]);
+ rows.push(['Travel within 15 miles of L1','included']);
+ tot.textContent='£'+total;ppl.textContent=n;
+ brk.innerHTML=rows.map(function(r){return'<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>'}).join('');
+ note.textContent=n>=6?'Groups of six or more are quoted individually, so treat this as a starting point.':'Sample prices. Final quote confirmed by email.';
+ var label=occ.options[occ.selectedIndex].text;
+ var body=['Hello Halo & Rouge,','','Here is my plan:','Occasion: '+label,'People: '+n,'Trial needed: '+(tr?'Yes':'No'),'Estimate: from £'+total,'','Date:','Location:','','Thank you'].join('\r\n');
+ mail.href='mailto:hello@example.com?subject='+encodeURIComponent('Plan my day: '+label)+'&body='+encodeURIComponent(body);
+}
+$('#minus').addEventListener('click',function(){if(n>1){n--;calc()}});
+$('#plus').addEventListener('click',function(){if(n<10){n++;calc()}});
+trial.addEventListener('click',function(){trial.setAttribute('aria-checked',trial.getAttribute('aria-checked')==='true'?'false':'true');calc()});
+occ.addEventListener('change',function(){
+ var i=LOOKS.map(function(l){return l.id}).indexOf(occ.value);
+ if(i>-1&&i!==idx)setLook(i);else calc();
+});
+
+/* reveals */
+var rv=$$('.rv,.cr');
+if('IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -4% 0px'});
+ rv.forEach(function(e){io.observe(e)});
+}else rv.forEach(function(e){e.classList.add('in')});
+
+/* parallax */
+var px=$$('.px[data-sp]'),tick=false;
+function par(){
+ tick=false;if(reduce.matches)return;
+ var h=window.innerHeight;
+ px.forEach(function(el){
+  var r=el.parentElement.getBoundingClientRect();
+  if(r.bottom<-200||r.top>h+200)return;
+  var c=r.top+r.height/2-h/2,v=Math.max(-110,Math.min(110,-c*parseFloat(el.getAttribute('data-sp'))));
+  el.style.setProperty('--py',v.toFixed(1)+'px');
+ });
+}
+function req(){if(!tick){tick=true;requestAnimationFrame(par)}}
+window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);
+
+/* magnetic buttons */
+if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){
+ $$('.mag').forEach(function(b){
+  b.addEventListener('pointermove',function(e){
+   if(reduce.matches)return;
+   var r=b.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)*.28,y=(e.clientY-r.top-r.height/2)*.4;
+   b.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px)';
+  });
+  b.addEventListener('pointerleave',function(){b.style.transform=''});
+ });
+}
+
+setLook(0,true);par();
+})();
+</script>
+</body>
+</html>

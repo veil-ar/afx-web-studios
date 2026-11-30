@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloom &amp; Bramble | Hand-tied flowers in Liverpool (sample design)</title>
+<meta name="description" content="Sample design for Bloom &amp; Bramble, a fictional Liverpool florist: seasonal hand-tied bunches, wedding flowers and local delivery, drawn as a paper-cut scrapbook notebook.">
+<meta name="theme-color" content="#f4ecdc">
+<script>document.documentElement.className='js';setTimeout(function(){if(!window.__bb)document.documentElement.classList.add('show-all')},3500)</script>
+<style>
+:root{--paper:#f4ecdc;--card:#fbf5e8;--ink:#2b2622;--ink2:#5a4e45;--blush:#e9a0a8;--sage:#8aa07a;--bl-ink:#8f3a47;--sg-ink:#4a5d3d;--desk:#d9c8a7;--pl:110px;--pr:56px;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+--hand:"Bradley Hand","Noteworthy","Segoe Print","Ink Free",cursive;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36 0 0 0 0 .27 0 0 0 0 .17 0 0 0 .3 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+--pp:#fbf5e8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--grain),var(--desk);color:var(--ink);font:17px/1.55 var(--serif);overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:8px;top:-60px;background:var(--ink);color:#fff;padding:12px 16px;z-index:50}
+.skip:focus{top:8px}
+.hid{position:absolute;width:0;height:0;overflow:hidden}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* page = the notebook leaf */
+.page{position:relative;max-width:1200px;margin:0 auto;overflow:hidden;overflow:clip;border-radius:3px;
+background:var(--grain),repeating-linear-gradient(transparent 0 31px,rgba(138,160,122,.3) 31px 32px),var(--paper);
+box-shadow:0 30px 60px -20px rgba(60,40,20,.45),0 2px 0 rgba(255,255,255,.35) inset}
+.page::before{content:"";position:absolute;top:0;bottom:0;left:calc(var(--pl) - 28px);width:2px;background:rgba(201,92,106,.5);box-shadow:5px 0 0 rgba(201,92,106,.32);z-index:0;pointer-events:none}
+@media(min-width:900px){.page::after{content:"";position:absolute;top:0;bottom:0;left:10px;width:44px;pointer-events:none;z-index:4;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='56'%3E%3Cellipse cx='24' cy='28' rx='9' ry='7' fill='%2338302a'/%3E%3Cellipse cx='24' cy='26.5' rx='9' ry='5.5' fill='%2352463c'/%3E%3Cpath d='M-2 22Q18 13 46 31' fill='none' stroke='%23857d72' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M-2 21Q18 12 46 30' fill='none' stroke='%23d8d2c6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") 0 6px/44px 56px repeat-y}}
+
+.sec{position:relative;isolation:isolate;padding:90px var(--pr) 84px var(--pl);overflow:hidden;overflow:clip}
+.hand{font-family:var(--hand);color:var(--sg-ink);font-weight:400;letter-spacing:0}
+.eyebrow{font-variant:small-caps;letter-spacing:.14em;font-size:.98rem;color:var(--ink2)}
+h2{font-size:clamp(2rem,4.3vw,3.4rem);line-height:1.02;letter-spacing:-.018em;font-weight:600}
+h3{font-size:1.25rem;line-height:1.15;letter-spacing:-.005em}
+
+/* torn paper */
+.paper{position:relative;z-index:2;isolation:isolate}
+.paper::before,.paper::after{content:"";position:absolute;z-index:-1;pointer-events:none}
+.paper::before{inset:-4px;background:#fffdf7;filter:url(#torn2) drop-shadow(0 7px 8px rgba(70,45,20,.26)) drop-shadow(0 1px 1px rgba(70,45,20,.2))}
+.paper::after{inset:0;background:var(--grain),var(--pp);filter:url(#torn)}
+
+/* washi tape */
+.tape{position:absolute;z-index:6;width:116px;height:30px;rotate:var(--tr,-4deg);filter:drop-shadow(0 1px 1.5px rgba(60,40,20,.28));pointer-events:none}
+.tape::before{content:"";position:absolute;inset:0;clip-path:polygon(0 0,3% 12%,0 25%,3% 38%,0 50%,3% 62%,0 75%,3% 88%,0 100%,100% 100%,97% 88%,100% 75%,97% 62%,100% 50%,97% 38%,100% 25%,97% 12%,100% 0)}
+.tp1::before{background:repeating-linear-gradient(135deg,rgba(233,160,168,.86) 0 8px,rgba(255,250,240,.5) 8px 16px)}
+.tp2::before{background:radial-gradient(circle,rgba(255,255,255,.6) 2px,transparent 2.6px) 0 0/11px 11px,rgba(138,160,122,.84)}
+.tp3::before{background:repeating-linear-gradient(90deg,rgba(43,38,34,.14) 0 2px,transparent 2px 11px),repeating-linear-gradient(0deg,rgba(43,38,34,.1) 0 2px,transparent 2px 11px),rgba(214,189,148,.86)}
+.tp4::before{background:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 3px,transparent 3px 9px),rgba(233,160,168,.84)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;font:600 1rem/1.2 var(--serif);letter-spacing:.01em;text-decoration:none;cursor:pointer;border:0;color:#f8f0e0;background:var(--ink);border-radius:3px 9px 4px 10px/9px 4px 10px 3px;box-shadow:3px 4px 0 var(--blush);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-1px,-2px) rotate(-.6deg);box-shadow:5px 7px 0 var(--blush)}
+.btn.alt{background:var(--blush);color:var(--ink);box-shadow:3px 4px 0 var(--ink)}
+.btn.alt:hover{box-shadow:5px 7px 0 var(--ink)}
+.link{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-decoration-color:var(--blush);text-decoration-thickness:3px;text-underline-offset:4px}
+
+/* nav */
+.top{position:relative;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:18px var(--pr) 0 var(--pl)}
+.brand{display:flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;font-size:1.35rem;font-weight:600;letter-spacing:-.01em;font-style:italic}
+.brand svg{width:34px;height:34px;flex:none}
+.top nav{display:flex;flex-wrap:wrap;gap:0 6px}
+.top nav a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;text-decoration:none;font-size:.98rem;position:relative}
+.top nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;height:3px;background:var(--blush);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.top nav a:hover::after,.top nav a:focus-visible::after{transform:scaleX(1)}
+.cnt{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 5px;background:var(--ink);color:#f8f0e0;font-size:.82rem;border-radius:50% 45% 55% 50%}
+
+/* hero */
+.hero{padding-top:30px;padding-bottom:96px}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:44px;align-items:center}
+.title{--pp:#fbf5e8;rotate:-1deg;padding:56px 54px 50px}
+.title .eyebrow{display:block;margin-bottom:14px}
+h1{font-size:clamp(2.4rem,5.1vw,4.5rem);line-height:.98;letter-spacing:-.025em;font-weight:600;text-wrap:balance}
+.circ{position:relative;display:inline-block;padding:0 .08em;white-space:nowrap}
+.circ svg{position:absolute;left:-.22em;right:-.22em;top:-.2em;bottom:-.12em;width:calc(100% + .44em);height:calc(100% + .32em);overflow:visible}
+.lede{margin-top:24px;max-width:34em;font-size:1.12rem;color:var(--ink2)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;margin-top:30px}
+.title .tape{left:34px;top:-15px}.title .t2{left:auto;right:42px;top:auto;bottom:-14px;--tr:3deg}
+.swash{display:block;width:210px;height:16px;margin-top:6px;overflow:visible}
+.scribble{position:absolute;left:4%;top:-34px;font-size:1.35rem;rotate:-4deg;z-index:3;white-space:nowrap}
+.pola{position:relative;z-index:2;width:min(100%,372px);margin-inline:auto;background:#fffdf7;padding:14px 14px 18px;rotate:3deg;filter:drop-shadow(0 12px 12px rgba(70,45,20,.3)) drop-shadow(0 1px 1px rgba(70,45,20,.25))}
+.pola .ph{position:relative;background:#e9dcc3}
+.pola .ph::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 22px rgba(60,40,20,.3),inset 0 0 0 1px rgba(0,0,0,.08);pointer-events:none}
+.scene{display:block;width:100%;height:auto;aspect-ratio:300/360}
+.pola figcaption{font-family:var(--hand);font-size:1.3rem;text-align:center;padding-top:12px;color:var(--ink2);line-height:1.2}
+.pola .tape{left:50%;margin-left:-58px;top:-16px}
+.pola.l{rotate:-3deg}
+.sticky{position:absolute;z-index:4;left:-22px;bottom:-34px;width:196px;padding:18px 16px 20px;background:var(--blush);font-family:var(--hand);font-size:1.12rem;line-height:1.25;rotate:-5deg;box-shadow:0 14px 10px -8px rgba(70,45,20,.45),0 1px 2px rgba(70,45,20,.3)}
+.arrow{position:absolute;z-index:3;width:120px;height:80px;overflow:visible}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:center}
+.about h2{margin:10px 0 28px}
+.scraps{display:grid;gap:22px}
+.scrap{display:grid;grid-template-columns:50px 1fr;gap:16px;align-items:start;padding:18px 22px 20px 18px;--pp:#fbf5e8;rotate:var(--rot,0deg)}
+.scrap:nth-child(2){--pp:#f6ead6;margin-left:30px}
+.scrap h3{margin-bottom:4px}
+.scrap p{color:var(--ink2)}
+.num{display:grid;place-items:center;width:46px;height:46px;border:2.5px solid var(--bl-ink);border-radius:52% 48% 55% 45%/48% 55% 45% 52%;font:1.5rem var(--hand);color:var(--bl-ink)}
+
+/* bunches */
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 30px;margin-bottom:44px}
+.sec-head .hand{font-size:1.4rem;rotate:-2deg;padding-bottom:6px}
+.sq{display:block;width:min(310px,80%);height:16px;margin-top:10px;overflow:visible}
+.bunch-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:start}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 26px}
+.idx{position:relative;z-index:2;rotate:var(--rot,0deg);filter:drop-shadow(0 2px 2px rgba(70,45,20,.25)) drop-shadow(0 9px 10px rgba(70,45,20,.14));transition:translate .25s}
+.idx:hover{translate:0 -4px}
+.ic{position:relative;min-height:236px;padding:12px 18px 14px;display:flex;flex-direction:column;border-radius:2px 4px 2px 5px;
+background:linear-gradient(#fffcf3 0 47px,transparent 47px),linear-gradient(transparent 47px,#d9707b 47px 49px,transparent 49px),repeating-linear-gradient(transparent 0 25px,rgba(138,160,122,.42) 25px 26px),#fffcf3;cursor:pointer}
+.ic:has(.add:focus-visible){outline:3px solid var(--ink);outline-offset:4px}
+.ic h3{font-size:1.2rem;height:34px;display:flex;align-items:center;max-width:62%;line-height:1.05}
+.ic .art{position:absolute;right:6px;top:-22px;width:112px;height:112px;rotate:var(--ar,6deg);pointer-events:none}
+.ic .note-t{margin-top:30px;max-width:100%;font-family:var(--hand);font-size:1.08rem;line-height:26px;color:var(--ink)}
+.ic .row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:1.6rem;font-weight:600;letter-spacing:-.01em}
+.add{position:static;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;background:none;border:0;font:1.1rem var(--hand);color:var(--bl-ink);cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.add::after{content:"";position:absolute;inset:0}
+.stamp{position:absolute;right:14px;bottom:56px;z-index:3;min-width:54px;height:54px;padding:0 8px;display:none;place-items:center;border:2.5px solid var(--bl-ink);color:var(--bl-ink);font:1.15rem var(--hand);rotate:-12deg;border-radius:50% 46% 52% 48%;background:rgba(233,160,168,.35);text-align:center;line-height:1}
+.idx.sel .stamp{display:grid;animation:thud .35s cubic-bezier(.3,1.6,.5,1)}
+@keyframes thud{from{transform:scale(1.7);opacity:0}to{transform:none;opacity:1}}
+
+/* order note */
+.note{position:sticky;top:18px;z-index:2;--pp:repeating-linear-gradient(transparent 0 43px,rgba(138,160,122,.4) 43px 44px),linear-gradient(90deg,transparent 40px,rgba(201,92,106,.5) 40px 42px,transparent 42px),#fffdf6;padding:40px 24px 26px 58px;rotate:1.2deg}
+.note .tape{left:42%;top:-15px}
+.note h3{font:2rem/1 var(--hand);color:var(--ink);margin-bottom:2px}
+.lines{min-height:88px}
+.lines li{display:flex;align-items:center;gap:6px;min-height:44px;font-size:.98rem;line-height:1.2}
+.lines .empty{font-family:var(--hand);font-size:1.12rem;color:var(--ink2);line-height:44px;display:block}
+.lines .nm{flex:1;min-width:0}
+.lines .pr{font-weight:600}
+.mini{width:44px;height:44px;flex:none;display:grid;place-items:center;background:none;border:0;font:1.4rem/1 var(--serif);color:var(--ink);cursor:pointer;margin:0 -8px 0 -4px}
+.mini:hover{color:var(--bl-ink)}
+.sumr{display:flex;justify-content:space-between;min-height:44px;align-items:center;font-size:.98rem}
+.sumr.tot{font-size:1.35rem;font-weight:600;border-top:2px solid var(--ink)}
+.note label{display:block;margin-top:2px;font:1.12rem/44px var(--hand);color:var(--sg-ink)}
+.note select,.note input{display:block;width:100%;min-height:44px;margin-top:-4px;padding:6px 10px;font:1rem var(--serif);color:var(--ink);background:rgba(255,255,255,.7);border:0;border-bottom:2px solid var(--ink);border-radius:2px 4px 0 0}
+.note .btn{width:100%;margin-top:20px}
+.msg{min-height:44px;padding-top:10px;font-family:var(--hand);font-size:1.1rem;line-height:1.25;color:var(--bl-ink)}
+
+/* weddings */
+.wed-wrap{position:relative}
+.wed{--pp:#efe2c8;padding:64px 56px 60px 64px;rotate:-.4deg}
+.wed-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:56px;align-items:start}
+.wed h2{margin:8px 0 18px}
+.wed p.lead{color:var(--ink2);max-width:32em}
+.makes{display:grid;grid-template-columns:1fr 1fr;gap:0 22px;margin:22px 0 8px}
+.makes li{display:flex;align-items:center;gap:10px;min-height:44px;line-height:1.2}
+.makes svg{width:26px;height:26px;flex:none}
+.wed .pola{margin:46px 0 0 8px;width:min(100%,330px)}
+.tracing{position:relative;padding:38px 28px 26px;background:rgba(255,252,244,.62);border:1.5px dashed rgba(43,38,34,.4);rotate:1.4deg;box-shadow:0 8px 14px -8px rgba(70,45,20,.3)}
+.tracing h3{font:1.9rem/1.1 var(--hand);color:var(--bl-ink);margin-bottom:14px}
+.tracing .tape{left:30px;top:-14px;--tr:-5deg}
+.tl li{position:relative;display:grid;grid-template-columns:46px 1fr;gap:0 16px;padding-bottom:26px}
+.tl li:last-child{padding-bottom:0}
+.tl .mk{width:46px;height:46px;overflow:visible}
+.tl .ln{position:absolute;left:22px;top:48px;bottom:2px;width:3px;background:repeating-linear-gradient(var(--bl-ink) 0 7px,transparent 7px 11px);opacity:.7;transform-origin:top;border-radius:2px}
+.tl li:last-child .ln{display:none}
+.when{font:1.1rem var(--hand);color:var(--sg-ink);display:block;line-height:1.1}
+.tl h4{font-size:1.1rem;line-height:1.2;margin:1px 0 2px}
+.tl p{font-size:.95rem;line-height:1.4;color:var(--ink2)}
+.pressed{position:absolute;z-index:3;width:104px;height:104px;pointer-events:none;overflow:visible;opacity:.92}
+
+/* delivery */
+.del-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+.map{position:relative;--pp:#f7efdc;padding:14px;rotate:-1.5deg}
+.map svg.m{display:block;width:100%;height:auto}
+.del h2{margin:8px 0 16px}
+.del p{color:var(--ink2);max-width:32em}
+.check{margin-top:26px;max-width:440px}
+.check label{display:block;font:1.3rem/1.3 var(--hand);color:var(--sg-ink);margin-bottom:4px}
+.fld{display:flex;gap:12px;align-items:stretch;flex-wrap:wrap}
+.fld input{flex:1 1 160px;min-width:0;min-height:48px;padding:8px 14px;font:1.15rem var(--serif);letter-spacing:.04em;text-transform:uppercase;color:var(--ink);background:rgba(255,255,255,.65);border:2px solid var(--ink);border-radius:3px 7px 3px 8px}
+.res{min-height:60px;margin-top:14px;font:1.3rem/1.25 var(--hand);color:var(--ink)}
+.res.yes{color:var(--sg-ink)}.res.no{color:var(--bl-ink)}
+.facts{display:grid;gap:2px;margin-top:10px;font-size:.98rem}
+.facts li{display:flex;gap:10px;min-height:32px;align-items:baseline}
+.facts li::before{content:"";flex:none;width:9px;height:9px;margin-top:.55em;background:var(--blush);rotate:45deg}
+
+/* ticket */
+.hours{padding-top:30px;padding-bottom:110px}
+.tk-wrap{position:relative;max-width:760px;margin:0 auto;rotate:-1.2deg;filter:drop-shadow(0 12px 12px rgba(70,45,20,.3)) drop-shadow(0 1px 1px rgba(70,45,20,.25))}
+.tk{display:grid;grid-template-columns:1fr 150px;background:var(--blush);
+-webkit-mask:radial-gradient(circle 13px at calc(100% - 150px) 0,#0000 98%,#000),radial-gradient(circle 13px at calc(100% - 150px) 100%,#0000 98%,#000);
+-webkit-mask-composite:source-in;mask:radial-gradient(circle 13px at calc(100% - 150px) 0,#0000 98%,#000),radial-gradient(circle 13px at calc(100% - 150px) 100%,#0000 98%,#000);mask-composite:intersect;border-radius:4px}
+.tk-main{padding:30px 34px 28px;border:2px dashed rgba(43,38,34,.55);margin:10px 0 10px 10px;position:relative;background:repeating-linear-gradient(135deg,rgba(255,255,255,.14) 0 10px,transparent 10px 20px)}
+.tk-main .adm{font:1.15rem var(--hand);color:var(--ink);display:block}
+.tk h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:2px 0 14px}
+.tk dl{display:grid;grid-template-columns:auto 1fr;gap:0 24px}
+.tk dt,.tk dd{min-height:34px;display:flex;align-items:center;line-height:1.2;font-size:1.02rem}
+.tk dt{font-weight:600}
+.tk .today{background:rgba(255,253,246,.7);box-shadow:-8px 0 0 rgba(255,253,246,.7),8px 0 0 rgba(255,253,246,.7)}
+.tk .st-line{margin-top:12px;font:1.15rem var(--hand);color:var(--ink)}
+.tk-stub{margin:10px 10px 10px 0;border:2px dashed rgba(43,38,34,.55);border-left:2px dashed rgba(43,38,34,.7);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:14px 8px}
+.serial{font:1.5rem var(--hand);rotate:-90deg;white-space:nowrap;margin:20px 0;color:var(--ink)}
+.bars{width:70px;height:56px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 13px)}
+
+/* footer */
+.ft{position:relative;isolation:isolate;padding:70px var(--pr) 48px var(--pl);--pp:#d3c19b;margin-top:0}
+.ft-in{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto;gap:20px 40px;align-items:end;padding:44px 40px 36px;--pp:#e6d7b6}
+.ft .big{font-size:1.9rem;font-weight:600;font-style:italic;letter-spacing:-.01em}
+.ft address{font-style:normal;line-height:1.7}
+.ft a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.sample{grid-column:1/-1;font-size:.95rem;border-top:1.5px solid rgba(43,38,34,.4);padding-top:14px;color:var(--ink)}
+
+/* pop-in flowers */
+.pop{position:absolute;z-index:1;--w:var(--s);width:var(--w);aspect-ratio:200/420;pointer-events:none;
+top:calc(var(--cy) - var(--w)*1.05);transform:translateX(0) rotate(var(--r)) scale(1)}
+.pop.L{left:calc(var(--w)*(var(--ck) - .5))}
+.pop.R{right:calc(var(--w)*(var(--ck) - .5))}
+.pop.fr{z-index:4}
+.pop svg{display:block;width:100%;height:100%;overflow:visible;transform-origin:50% 100%}
+html.js .pop{opacity:0;transition:transform 1.25s cubic-bezier(.34,1.62,.5,1) var(--dl,0s),opacity .5s ease var(--dl,0s)}
+html.js .pop.L{transform:translateX(calc(var(--w)*-1.15)) rotate(calc(var(--r) - 38deg)) scale(.6)}
+html.js .pop.R{transform:translateX(calc(var(--w)*1.15)) rotate(calc(var(--r) + 38deg)) scale(.6)}
+html.js .pop.in{opacity:1;transform:translateX(0) rotate(var(--r)) scale(1)}
+html.js .pop svg{animation:sway 7s ease-in-out infinite;animation-play-state:paused;animation-delay:var(--sd,0s)}
+html.js .pop.vis svg{animation-play-state:running}
+@keyframes sway{0%,100%{transform:rotate(-1.8deg)}50%{transform:rotate(2deg)}}
+/* flower colour sets (custom props reach the <use> shadow trees) */
+.f1{fill:var(--f1)}.f2{fill:var(--f2)}.f3{fill:var(--f3)}.f4{fill:var(--f4)}.f5{fill:var(--f5)}.f6{fill:var(--f6)}
+.g1{fill:var(--g1,#7f9970)}.g2{fill:var(--g2,#8aa07a)}.g3{fill:#6c8760}
+.e1{fill:var(--e1,#8fa89a)}.e2{fill:var(--e2,#a7bdae)}.e3{fill:var(--e3,#7a9488)}
+.st{fill:none;stroke:#6c8760;stroke-width:5;stroke-linecap:round}
+.vn{fill:none;stroke:rgba(255,255,255,.3);stroke-width:1.3;stroke-linecap:round}
+.lv{fill:none;stroke:rgba(30,50,25,.28);stroke-width:1.3;stroke-linecap:round}
+.dahlia{--f1:#bf3f64;--f2:#d65a7a;--f3:#e7788d;--f4:#f2a0ac;--f5:#f8c4c8;--f6:#f2b84b}
+.dahlia.v2{--f1:#c2491f;--f2:#dd6a2b;--f3:#ee8b3a;--f4:#f6ac55;--f5:#fad08a}
+.dahlia.v3{--f1:#6e1f3a;--f2:#8f2c4a;--f3:#b0405d;--f4:#cf6a82;--f5:#e598a8}
+.ranun{--f1:#f3cbb0;--f2:#efb593;--f3:#f2c2a4;--f4:#eaa07c;--f5:#f0b896;--f6:#d9855a}
+.ranun.v2{--f1:#f8e08e;--f2:#f3d06b;--f3:#f9e7a8;--f4:#efc24f;--f5:#f6d981;--f6:#d99a2b}
+.ranun.v3{--f1:#f6c1cb;--f2:#ee9fb0;--f3:#f8d3da;--f4:#e58aa0;--f5:#f1b0be;--f6:#c75a76}
+.poppy{--f1:#df3a29;--f2:#f0583a;--f3:#8d9b78}
+.poppy.v2{--f1:#f08029;--f2:#f79d44}
+.poppy.v3{--f1:#f2b0b9;--f2:#f8cdd2}
+.tulip{--f1:#c9453a;--f2:#e8664a;--f3:#f08a6c;--f4:#f5a583}
+.tulip.v2{--f1:#d9a526;--f2:#efc443;--f3:#f5d46c;--f4:#f9e49a}
+.tulip.v3{--f1:#c95a80;--f2:#df7897;--f3:#ea96ae;--f4:#f4b9c9}
+.anem{--f1:#f7f2e7;--f2:#fffdf8;--f3:#2f2a3d;--f4:#6b5a8c}
+.anem.v2{--f1:#efb0c3;--f2:#f8d2dd}
+.euc{--e1:#8fa89a;--e2:#a7bdae;--e3:#7a9488}
+.euc.v2{--e1:#9aa67a;--e2:#b3bd96;--e3:#86935f}
+
+/* reveal + doodles */
+.draw{fill:none;stroke:var(--bl-ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.draw.sg{stroke:var(--sg-ink)}
+html.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease var(--d,0s),transform .8s cubic-bezier(.2,.8,.2,1) var(--d,0s)}
+html.js .rv.in{opacity:1;transform:none}
+html.js .draw{stroke-dashoffset:1.02;transition:stroke-dashoffset 1.3s cubic-bezier(.5,0,.2,1) var(--d,.3s)}
+html.js .dr.in .draw{stroke-dashoffset:0}
+html.js .ln{transform:scaleY(0);transition:transform 1.1s ease .2s}
+html.js .in .ln{transform:scaleY(1)}
+html.js .tl li .mk .draw{transition-delay:.1s}
+
+@media(max-width:1020px){
+.bunch-grid{grid-template-columns:1fr}
+.note{position:relative;top:0;max-width:440px;margin:10px auto 0}
+.wed-grid,.del-grid,.about-grid{grid-template-columns:1fr;gap:44px}
+.wed .pola{margin:40px auto 0}
+}
+@media(max-width:900px){
+:root{--pl:56px;--pr:30px}
+.hero-grid{grid-template-columns:1fr;gap:70px}
+.pola{width:min(100%,340px)}
+.sec{padding-top:72px;padding-bottom:70px}
+.hide-m{display:none}
+}
+@media(max-width:640px){
+:root{--pl:34px;--pr:16px}
+body{font-size:16px}
+.top{padding-top:10px}
+.brand{font-size:1.2rem}
+.top nav a{padding:0 8px;font-size:.92rem}
+.title{padding:44px 24px 40px}
+.cards{grid-template-columns:1fr;gap:34px}
+.wed{padding:48px 22px 40px}
+.makes{grid-template-columns:1fr}
+.scrap:nth-child(2){margin-left:0}
+.scrap{grid-template-columns:44px 1fr;padding:16px 16px 18px 12px}
+.ft-in{grid-template-columns:1fr;padding:38px 22px 28px}
+.tk{grid-template-columns:1fr 92px}
+.tk{-webkit-mask:radial-gradient(circle 11px at calc(100% - 92px) 0,#0000 98%,#000),radial-gradient(circle 11px at calc(100% - 92px) 100%,#0000 98%,#000);-webkit-mask-composite:source-in;mask:radial-gradient(circle 11px at calc(100% - 92px) 0,#0000 98%,#000),radial-gradient(circle 11px at calc(100% - 92px) 100%,#0000 98%,#000);mask-composite:intersect}
+.tk-main{padding:22px 16px}
+.bars{width:48px}
+.serial{font-size:1.2rem}
+.tk dl{gap:0 14px}
+.sticky{left:auto;right:-6px;bottom:-40px;width:170px}
+.pop{--w:calc(var(--s)*.52)}
+.pop.hm{display:none}
+.lines li{font-size:.92rem}
+.note{padding:38px 16px 22px 50px}
+.note{--pp:repeating-linear-gradient(transparent 0 43px,rgba(138,160,122,.4) 43px 44px),linear-gradient(90deg,transparent 34px,rgba(201,92,106,.5) 34px 36px,transparent 36px),#fffdf6}
+}
+@media(prefers-reduced-motion:reduce){
+html.js .pop,html.js .pop.L,html.js .pop.R{opacity:1;transform:translateX(0) rotate(var(--r)) scale(1);transition:none}
+html.js .pop svg{animation:none}
+html.js .rv{opacity:1;transform:none;transition:none}
+html.js .draw{stroke-dashoffset:0;transition:none}
+html.js .ln{transform:none;transition:none}
+.idx.sel .stamp{animation:none}
+.btn,.idx{transition:none}
+}
+html.show-all .rv,html.show-all .pop{opacity:1}
+html.show-all.js .pop.L,html.show-all.js .pop.R{transform:translateX(0) rotate(var(--r)) scale(1)}
+html.show-all .rv{transform:none}
+html.show-all .draw{stroke-dashoffset:0}
+html.show-all .ln{transform:none}
+
+.hero-r{position:relative}
+.tk dl{display:block}
+.tk dl .hr{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px;min-height:36px;line-height:1.2;font-size:1.02rem}
+.tk dl .hr b{font-weight:600}
+.mk text{font-family:var(--hand);font-size:21px;fill:var(--bl-ink);text-anchor:middle}
+.mt text{font-family:var(--hand);font-size:16px;fill:#2b2622}
+</style>
+</head>
+<body>
+<a class="skip" href="#bunches">Skip to this week's bunches</a>
+<svg class="hid" width="0" height="0" aria-hidden="true" focusable="false"><defs><filter id="ps" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB"><feDropShadow dx="1.2" dy="2.6" stdDeviation="1.8" flood-color="#3a2a1c" flood-opacity=".38"/></filter><filter id="torn" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="12" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="torn2" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".06 .09" numOctaves="3" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="G" yChannelSelector="R"/></filter><filter id="grainf" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="g"/><feColorMatrix in="g" values="0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .14 0 0 0 .18 0"/></filter><g id="dp0"><path d="M0 0C-15.2 -24.6 -12.8 -81 0 -88C12.8 -81 15.2 -24.6 0 0Z"/><path class="vn" d="M0 -5V-62"/></g><g id="dp1"><path d="M0 0C-15.2 -20.7 -12.8 -68.1 0 -74C12.8 -68.1 15.2 -20.7 0 0Z"/><path class="vn" d="M0 -5V-52"/></g><g id="dp2"><path d="M0 0C-14.3 -16.8 -12 -55.2 0 -60C12 -55.2 14.3 -16.8 0 0Z"/><path class="vn" d="M0 -5V-42"/></g><g id="dp3"><path d="M0 0C-13.3 -12.9 -11.2 -42.3 0 -46C11.2 -42.3 13.3 -12.9 0 0Z"/><path class="vn" d="M0 -5V-32"/></g><g id="dp4"><path d="M0 0C-11.4 -9 -9.6 -29.4 0 -32C9.6 -29.4 11.4 -9 0 0Z"/><path class="vn" d="M0 -5V-22"/></g><g id="b-dahlia"><g class="f1" filter="url(#ps)" transform="translate(100 100)"><use href="#dp0" transform="rotate(0)"/><use href="#dp0" transform="rotate(22.5)"/><use href="#dp0" transform="rotate(45)"/><use href="#dp0" transform="rotate(67.5)"/><use href="#dp0" transform="rotate(90)"/><use href="#dp0" transform="rotate(112.5)"/><use href="#dp0" transform="rotate(135)"/><use href="#dp0" transform="rotate(157.5)"/><use href="#dp0" transform="rotate(180)"/><use href="#dp0" transform="rotate(202.5)"/><use href="#dp0" transform="rotate(225)"/><use href="#dp0" transform="rotate(247.5)"/><use href="#dp0" transform="rotate(270)"/><use href="#dp0" transform="rotate(292.5)"/><use href="#dp0" transform="rotate(315)"/><use href="#dp0" transform="rotate(337.5)"/></g><g class="f2" filter="url(#ps)" transform="translate(100 100)"><use href="#dp1" transform="rotate(6)"/><use href="#dp1" transform="rotate(31.7)"/><use href="#dp1" transform="rotate(57.4)"/><use href="#dp1" transform="rotate(83.1)"/><use href="#dp1" transform="rotate(108.9)"/><use href="#dp1" transform="rotate(134.6)"/><use href="#dp1" transform="rotate(160.3)"/><use href="#dp1" transform="rotate(186)"/><use href="#dp1" transform="rotate(211.7)"/><use href="#dp1" transform="rotate(237.4)"/><use href="#dp1" transform="rotate(263.1)"/><use href="#dp1" transform="rotate(288.9)"/><use href="#dp1" transform="rotate(314.6)"/><use href="#dp1" transform="rotate(340.3)"/></g><g class="f3" filter="url(#ps)" transform="translate(100 100)"><use href="#dp2" transform="rotate(0)"/><use href="#dp2" transform="rotate(30)"/><use href="#dp2" transform="rotate(60)"/><use href="#dp2" transform="rotate(90)"/><use href="#dp2" transform="rotate(120)"/><use href="#dp2" transform="rotate(150)"/><use href="#dp2" transform="rotate(180)"/><use href="#dp2" transform="rotate(210)"/><use href="#dp2" transform="rotate(240)"/><use href="#dp2" transform="rotate(270)"/><use href="#dp2" transform="rotate(300)"/><use href="#dp2" transform="rotate(330)"/></g><g class="f4" filter="url(#ps)" transform="translate(100 100)"><use href="#dp3" transform="rotate(8)"/><use href="#dp3" transform="rotate(44)"/><use href="#dp3" transform="rotate(80)"/><use href="#dp3" transform="rotate(116)"/><use href="#dp3" transform="rotate(152)"/><use href="#dp3" transform="rotate(188)"/><use href="#dp3" transform="rotate(224)"/><use href="#dp3" transform="rotate(260)"/><use href="#dp3" transform="rotate(296)"/><use href="#dp3" transform="rotate(332)"/></g><g class="f5" filter="url(#ps)" transform="translate(100 100)"><use href="#dp4" transform="rotate(0)"/><use href="#dp4" transform="rotate(45)"/><use href="#dp4" transform="rotate(90)"/><use href="#dp4" transform="rotate(135)"/><use href="#dp4" transform="rotate(180)"/><use href="#dp4" transform="rotate(225)"/><use href="#dp4" transform="rotate(270)"/><use href="#dp4" transform="rotate(315)"/></g><circle cx="100" cy="100" r="8.5" class="f6"/><circle cx="100" cy="100" r="3.5" fill="#c9751a" opacity=".7"/></g><g id="rp"><path d="M0 0C-30 -14 -34 -52 -14 -62C-6 -66 6 -66 14 -62C34 -52 30 -14 0 0Z"/><path class="vn" d="M0 -8C-5 -26 -5 -44 0 -56"/></g><g id="b-ranun"><g class="f1" filter="url(#ps)" transform="translate(100 100)"><use href="#rp" transform="rotate(0) scale(1.12)"/><use href="#rp" transform="rotate(40) scale(1.12)"/><use href="#rp" transform="rotate(80) scale(1.12)"/><use href="#rp" transform="rotate(120) scale(1.12)"/><use href="#rp" transform="rotate(160) scale(1.12)"/><use href="#rp" transform="rotate(200) scale(1.12)"/><use href="#rp" transform="rotate(240) scale(1.12)"/><use href="#rp" transform="rotate(280) scale(1.12)"/><use href="#rp" transform="rotate(320) scale(1.12)"/></g><g class="f2" filter="url(#ps)" transform="translate(100 100)"><use href="#rp" transform="rotate(20) scale(1)"/><use href="#rp" transform="rotate(60) scale(1)"/><use href="#rp" transform="rotate(100) scale(1)"/><use href="#rp" transform="rotate(140) scale(1)"/><use href="#rp" transform="rotate(180) scale(1)"/><use href="#rp" transform="rotate(220) scale(1)"/><use href="#rp" transform="rotate(260) scale(1)"/><use href="#rp" transform="rotate(300) scale(1)"/><use href="#rp" transform="rotate(340) scale(1)"/></g><g class="f3" filter="url(#ps)" transform="translate(100 100)"><use href="#rp" transform="rotate(10) scale(0.86)"/><use href="#rp" transform="rotate(55) scale(0.86)"/><use href="#rp" transform="rotate(100) scale(0.86)"/><use href="#rp" transform="rotate(145) scale(0.86)"/><use href="#rp" transform="rotate(190) scale(0.86)"/><use href="#rp" transform="rotate(235) scale(0.86)"/><use href="#rp" transform="rotate(280) scale(0.86)"/><use href="#rp" transform="rotate(325) scale(0.86)"/></g><g class="f4" filter="url(#ps)" transform="translate(100 100)"><use href="#rp" transform="rotate(30) scale(0.72)"/><use href="#rp" transform="rotate(75) scale(0.72)"/><use href="#rp" transform="rotate(120) scale(0.72)"/><use href="#rp" transform="rotate(165) scale(0.72)"/><use href="#rp" transform="rotate(210) scale(0.72)"/><use href="#rp" transform="rotate(255) scale(0.72)"/><use href="#rp" transform="rotate(300) scale(0.72)"/><use href="#rp" transform="rotate(345) scale(0.72)"/></g><g class="f5" filter="url(#ps)" transform="translate(100 100)"><use href="#rp" transform="rotate(5) scale(0.58)"/><use href="#rp" transform="rotate(56.4) scale(0.58)"/><use href="#rp" transform="rotate(107.9) scale(0.58)"/><use href="#rp" transform="rotate(159.3) scale(0.58)"/><use href="#rp" transform="rotate(210.7) scale(0.58)"/><use href="#rp" transform="rotate(262.1) scale(0.58)"/><use href="#rp" transform="rotate(313.6) scale(0.58)"/></g><g class="f2" filter="url(#ps)" transform="translate(100 100)"><use href="#rp" transform="rotate(0) scale(0.42)"/><use href="#rp" transform="rotate(60) scale(0.42)"/><use href="#rp" transform="rotate(120) scale(0.42)"/><use href="#rp" transform="rotate(180) scale(0.42)"/><use href="#rp" transform="rotate(240) scale(0.42)"/><use href="#rp" transform="rotate(300) scale(0.42)"/></g><circle cx="100" cy="100" r="9" class="f6"/><path d="M96 100a4 4 0 1 1 4 4" fill="none" stroke="rgba(60,20,10,.35)" stroke-width="1.6"/></g><g id="pp"><path d="M0 0C-52 -14 -66 -70 -34 -84C-12 -92 12 -92 34 -84C66 -70 52 -14 0 0Z"/><path class="vn" d="M0 -8V-70M-10 -10C-24 -34 -30 -56 -26 -72M10 -10C24 -34 30 -56 26 -72"/></g><g id="b-poppy"><g class="f1" filter="url(#ps)" transform="translate(100 100)"><use href="#pp" transform="rotate(15)"/><use href="#pp" transform="rotate(105)"/><use href="#pp" transform="rotate(195)"/><use href="#pp" transform="rotate(285)"/></g><g class="f2" filter="url(#ps)" transform="translate(100 100)"><use href="#pp" transform="rotate(60) scale(0.82)"/><use href="#pp" transform="rotate(150) scale(0.82)"/><use href="#pp" transform="rotate(240) scale(0.82)"/><use href="#pp" transform="rotate(330) scale(0.82)"/></g><g transform="translate(100 100)" fill="#2b2622" stroke="#2b2622" stroke-width="1.3"><path d="M0 -12L0 -27"/><circle cx="0" cy="-28" r="2.3" stroke="none"/><path d="M4.1 -11.3L9.2 -25.4"/><circle cx="9.6" cy="-26.3" r="2.3" stroke="none"/><path d="M7.7 -9.2L17.4 -20.7"/><circle cx="18" cy="-21.4" r="2.3" stroke="none"/><path d="M10.4 -6L23.4 -13.5"/><circle cx="24.2" cy="-14" r="2.3" stroke="none"/><path d="M11.8 -2.1L26.6 -4.7"/><circle cx="27.6" cy="-4.9" r="2.3" stroke="none"/><path d="M11.8 2.1L26.6 4.7"/><circle cx="27.6" cy="4.9" r="2.3" stroke="none"/><path d="M10.4 6L23.4 13.5"/><circle cx="24.2" cy="14" r="2.3" stroke="none"/><path d="M7.7 9.2L17.4 20.7"/><circle cx="18" cy="21.4" r="2.3" stroke="none"/><path d="M4.1 11.3L9.2 25.4"/><circle cx="9.6" cy="26.3" r="2.3" stroke="none"/><path d="M0 12L0 27"/><circle cx="0" cy="28" r="2.3" stroke="none"/><path d="M-4.1 11.3L-9.2 25.4"/><circle cx="-9.6" cy="26.3" r="2.3" stroke="none"/><path d="M-7.7 9.2L-17.4 20.7"/><circle cx="-18" cy="21.4" r="2.3" stroke="none"/><path d="M-10.4 6L-23.4 13.5"/><circle cx="-24.2" cy="14" r="2.3" stroke="none"/><path d="M-11.8 2.1L-26.6 4.7"/><circle cx="-27.6" cy="4.9" r="2.3" stroke="none"/><path d="M-11.8 -2.1L-26.6 -4.7"/><circle cx="-27.6" cy="-4.9" r="2.3" stroke="none"/><path d="M-10.4 -6L-23.4 -13.5"/><circle cx="-24.2" cy="-14" r="2.3" stroke="none"/><path d="M-7.7 -9.2L-17.4 -20.7"/><circle cx="-18" cy="-21.4" r="2.3" stroke="none"/><path d="M-4.1 -11.3L-9.2 -25.4"/><circle cx="-9.6" cy="-26.3" r="2.3" stroke="none"/></g><g transform="translate(100 100)"><circle r="12" class="f3"/><g stroke="rgba(30,40,20,.5)" stroke-width="1.2"><path d="M0 0L0 -10"/><path d="M0 0L7.1 -7.1"/><path d="M0 0L10 0"/><path d="M0 0L7.1 7.1"/><path d="M0 0L0 10"/><path d="M0 0L-7.1 7.1"/><path d="M0 0L-10 0"/><path d="M0 0L-7.1 -7.1"/></g></g></g><g id="b-tulip"><g filter="url(#ps)"><path class="f1" d="M100 176C56 176 50 100 62 44C80 70 92 84 100 94C108 84 120 70 138 44C150 100 144 176 100 176Z"/></g><g filter="url(#ps)"><path class="f2" d="M100 180C58 176 52 112 66 62C86 96 98 124 100 180Z"/></g><g filter="url(#ps)"><path class="f3" d="M100 180C142 176 148 112 134 62C114 96 102 124 100 180Z"/></g><g filter="url(#ps)"><path class="f4" d="M100 182C80 172 82 102 100 52C118 102 120 172 100 182Z"/><path class="vn" d="M100 170C94 140 94 100 100 66"/></g></g><g id="ap"><path d="M0 0C-36 -10 -44 -58 -18 -68C-6 -72 6 -72 18 -68C44 -58 36 -10 0 0Z"/><path class="vn" style="stroke:rgba(90,70,60,.18)" d="M0 -10V-58M-9 -12C-18 -30 -22 -46 -18 -58M9 -12C18 -30 22 -46 18 -58"/></g><g id="b-anem"><g class="f1" filter="url(#ps)" transform="translate(100 100)"><use href="#ap" transform="rotate(0) scale(1.1)"/><use href="#ap" transform="rotate(51.4) scale(1.1)"/><use href="#ap" transform="rotate(102.9) scale(1.1)"/><use href="#ap" transform="rotate(154.3) scale(1.1)"/><use href="#ap" transform="rotate(205.7) scale(1.1)"/><use href="#ap" transform="rotate(257.1) scale(1.1)"/><use href="#ap" transform="rotate(308.6) scale(1.1)"/></g><g class="f2" filter="url(#ps)" transform="translate(100 100)"><use href="#ap" transform="rotate(25) scale(0.88)"/><use href="#ap" transform="rotate(76.4) scale(0.88)"/><use href="#ap" transform="rotate(127.9) scale(0.88)"/><use href="#ap" transform="rotate(179.3) scale(0.88)"/><use href="#ap" transform="rotate(230.7) scale(0.88)"/><use href="#ap" transform="rotate(282.1) scale(0.88)"/><use href="#ap" transform="rotate(333.6) scale(0.88)"/></g><g class="f4"><circle cx="100" cy="75" r="2.3"/><circle cx="107" cy="76" r="2.3"/><circle cx="113.5" cy="79" r="2.3"/><circle cx="118.9" cy="83.6" r="2.3"/><circle cx="122.7" cy="89.6" r="2.3"/><circle cx="124.7" cy="96.4" r="2.3"/><circle cx="124.7" cy="103.6" r="2.3"/><circle cx="122.7" cy="110.4" r="2.3"/><circle cx="118.9" cy="116.4" r="2.3"/><circle cx="113.5" cy="121" r="2.3"/><circle cx="107" cy="124" r="2.3"/><circle cx="100" cy="125" r="2.3"/><circle cx="93" cy="124" r="2.3"/><circle cx="86.5" cy="121" r="2.3"/><circle cx="81.1" cy="116.4" r="2.3"/><circle cx="77.3" cy="110.4" r="2.3"/><circle cx="75.3" cy="103.6" r="2.3"/><circle cx="75.3" cy="96.4" r="2.3"/><circle cx="77.3" cy="89.6" r="2.3"/><circle cx="81.1" cy="83.6" r="2.3"/><circle cx="86.5" cy="79" r="2.3"/><circle cx="93" cy="76" r="2.3"/></g><circle cx="100" cy="100" r="17" class="f3"/><circle cx="96" cy="95" r="5" fill="#fff" opacity=".14"/></g><symbol id="dahlia" viewBox="0 0 200 420" overflow="visible"><g filter="url(#ps)"><path class="st" d="M100 100C96 190 106 300 100 420"/><path class="g1" d="M100 330C70 322 44 296 34 264C66 262 92 290 100 330Z"/><path class="lv" d="M100 330C80 312 56 288 38 266"/><path class="g2" d="M101 276C130 268 152 240 162 208C132 208 108 236 101 276Z"/><path class="lv" d="M101 276C124 256 144 232 158 210"/><path class="g1" d="M101 380C128 376 150 356 160 330C132 328 108 350 101 380Z"/><path class="lv" d="M101 380C124 362 142 346 156 332"/></g><use href="#b-dahlia"/></symbol><symbol id="ranun" viewBox="0 0 200 420" overflow="visible"><g filter="url(#ps)"><path class="st" d="M100 100C108 190 92 300 100 420"/><path class="g2" d="M100 300C72 296 50 272 44 244C70 242 92 266 100 300Z"/><path class="lv" d="M100 300C80 280 60 260 46 246"/><path class="g1" d="M100 350C130 344 152 322 158 294C130 294 108 318 100 350Z"/><path class="lv" d="M100 350C124 330 142 312 154 296"/></g><use href="#b-ranun"/></symbol><symbol id="poppy" viewBox="0 0 200 420" overflow="visible"><g filter="url(#ps)"><path class="st" d="M100 100C70 180 130 270 96 350S104 400 100 420"/><path class="g1" d="M99 330C64 322 42 296 44 262C70 268 94 296 99 330Z"/><path class="lv" d="M99 330C76 306 56 284 46 264"/><path class="g2" d="M100 392C124 386 142 368 148 346C124 348 106 366 100 392Z"/><path class="lv" d="M100 392C118 376 134 362 144 348"/></g><use href="#b-poppy"/></symbol><symbol id="tulip" viewBox="0 0 200 420" overflow="visible"><g filter="url(#ps)"><path class="st" d="M100 176V420"/><path class="g1" d="M100 420C44 384 30 306 48 236C80 292 96 354 100 420Z"/><path class="lv" d="M100 410C62 370 52 310 52 250"/><path class="g2" d="M100 420C156 384 170 306 152 236C120 292 104 354 100 420Z"/><path class="lv" d="M100 410C138 370 148 310 148 250"/></g><use href="#b-tulip"/></symbol><symbol id="anem" viewBox="0 0 200 420" overflow="visible"><g filter="url(#ps)"><path class="st" d="M100 100C94 200 106 300 100 420"/><path class="g2" d="M100 300C70 300 50 280 40 250C70 252 90 270 100 300Z"/><path class="lv" d="M100 300C76 290 58 272 44 252"/><path class="g1" d="M101 350C130 350 150 330 160 300C130 302 110 320 101 350Z"/><path class="lv" d="M101 350C124 338 142 320 156 302"/></g><use href="#b-anem"/></symbol><symbol id="euc" viewBox="0 0 200 420" overflow="visible"><g filter="url(#ps)"><path class="st" style="stroke-width:3.5" d="M104.9 420L104.5 408L104 396L103.2 384L102.3 372L101.3 360L100.2 348L99.1 336L98.1 324L97.1 312L96.3 300L95.7 288L95.2 276L95 264L95 252L95.3 240L95.8 228L96.5 216L97.3 204L98.3 192L99.3 180L100.4 168L101.5 156L102.5 144L103.4 132L104.1 120L104.6 108L104.9 96L105 84L104.8 72L104.4 60L103.8 48L103 36L102.1 24"/></g><g class="e1" filter="url(#ps)"><ellipse cx="78.2" cy="384" rx="26" ry="18" transform="rotate(26 78.2 384)"/><ellipse cx="118.4" cy="294" rx="23.3" ry="16.1" transform="rotate(-26 118.4 294)"/><ellipse cx="77.5" cy="204" rx="20.6" ry="14.2" transform="rotate(26 77.5 204)"/><ellipse cx="121.5" cy="114" rx="17.8" ry="12.3" transform="rotate(-26 121.5 114)"/><ellipse cx="100" cy="30" rx="10" ry="15"/></g><g class="e2" filter="url(#ps)"><ellipse cx="124.9" cy="354" rx="25.1" ry="17.4" transform="rotate(-26 124.9 354)"/><ellipse cx="73.5" cy="264" rx="22.4" ry="15.5" transform="rotate(26 73.5 264)"/><ellipse cx="118.8" cy="174" rx="19.7" ry="13.6" transform="rotate(-26 118.8 174)"/><ellipse cx="88.7" cy="84" rx="16.9" ry="11.7" transform="rotate(26 88.7 84)"/></g><g class="e3" filter="url(#ps)"><ellipse cx="74.8" cy="324" rx="24.2" ry="16.7" transform="rotate(26 74.8 324)"/><ellipse cx="116.2" cy="234" rx="21.5" ry="14.9" transform="rotate(-26 116.2 234)"/><ellipse cx="84.5" cy="144" rx="18.7" ry="13" transform="rotate(26 84.5 144)"/></g></symbol></defs></svg>
+<div class="page" id="top">
+<header class="top">
+<a class="brand" href="#top"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#b-ranun" class="ranun v3"/></svg>Bloom &amp; Bramble</a>
+<nav aria-label="Main"><a href="#bunches">Bunches</a><a href="#weddings">Weddings</a><a href="#visit">Delivery &amp; hours</a><a href="#order">Order note <span class="cnt" id="cnt">0</span></a></nav>
+</header>
+<main>
+<section class="sec hero" aria-labelledby="h1">
+<div class="pop L fr" style="--s:240px;--ck:-0.28;--cy:66%;--r:84deg;--dl:0.55s;--sd:-1.7s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#dahlia" class="dahlia"/></svg></div>
+<div class="pop R " style="--s:230px;--ck:0.05;--cy:17%;--r:-80deg;--dl:0.25s;--sd:-0.8s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#poppy" class="poppy"/></svg></div>
+<div class="pop R fr hm" style="--s:150px;--ck:0.12;--cy:80%;--r:-64deg;--dl:0.85s;--sd:-2.5s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#euc" class="euc"/></svg></div>
+<div class="pop R hm" style="--s:170px;--ck:-0.05;--cy:90%;--r:-70deg;--dl:1.05s;--sd:-3.2s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#ranun" class="ranun v2"/></svg></div>
+<div class="hero-grid">
+<div class="title paper rv">
+<span class="tape tp1" style="" aria-hidden="true"></span><span class="tape tp2 t2" style="" aria-hidden="true"></span>
+<span class="eyebrow">Bloom &amp; Bramble &middot; independent florist</span>
+<h1 id="h1">Flowers, tied by <span class="circ dr">hand<svg viewBox="0 0 160 80" preserveAspectRatio="none" aria-hidden="true"><path class="draw" pathLength="1" style="--d:.9s" d="M22 44C18 14 118 4 142 30C160 54 92 76 40 68C8 62 6 36 34 22"/></svg></span> in Liverpool</h1>
+<svg class="swash dr" viewBox="0 0 210 16" aria-hidden="true"><path class="draw" pathLength="1" style="--d:1.3s" d="M3 9C20 1 30 15 48 8S76 2 94 9 124 15 142 8 176 3 207 8"/></svg>
+<p class="lede">Seasonal bunches, wedding flowers and the odd wild armful. Bought at dawn, wrapped in brown paper before the kettle goes cold.</p>
+<div class="cta"><a class="btn" href="#bunches">Choose this week's bunches</a><a class="link" href="#weddings">Wedding flowers</a></div>
+</div>
+<div class="hero-r">
+<p class="scribble hand">this week: dahlias!</p>
+<svg class="arrow dr" style="left:48%;top:-52px" viewBox="0 0 100 64" aria-hidden="true"><path class="draw" pathLength="1" style="--d:1.1s" d="M4 10C40 -2 80 14 84 50"/><path class="draw" pathLength="1" style="--d:1.9s" d="M68 38L84 52L94 34"/></svg>
+<figure class="pola rv" style="--d:.2s">
+<span class="tape tp4" style="" aria-hidden="true"></span>
+<div class="ph"><!-- PHOTO SLOT: replace with client photography -->
+<svg class="scene" viewBox="0 0 300 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a ceramic vase of dahlias, tulips, poppies and eucalyptus on a wooden table by a window">
+<rect width="300" height="360" fill="#e9dcc3"/><path d="M190 0H300V268H150Z" fill="#fff6e0" opacity=".5"/><path d="M215 0H300V268H190Z" fill="#fff6e0" opacity=".35"/>
+<rect x="34" y="40" width="62" height="82" fill="#d9c7a4" stroke="#b79d73" stroke-width="3"/><rect x="42" y="48" width="46" height="66" fill="#c9d3b8"/><path d="M42 114L62 86L74 100L82 92L88 114Z" fill="#8aa07a"/>
+<rect y="262" width="300" height="98" fill="#b98a5e"/><rect y="262" width="300" height="5" fill="#9d7249"/><path d="M0 300H300M0 330H300" stroke="#a37a52" stroke-width="1.2" opacity=".6"/><path d="M20 282C80 278 120 286 190 281M60 348C130 344 200 351 290 346" stroke="#a37a52" stroke-width="1" fill="none" opacity=".6"/>
+<ellipse cx="150" cy="330" rx="54" ry="8" fill="#2b2622" opacity=".2"/>
+<use href="#euc" width="200" height="420" class="euc" transform="translate(150 262) rotate(-36) scale(0.5) translate(-100 -400)"/><use href="#euc" width="200" height="420" class="euc v2" transform="translate(150 262) rotate(34) scale(0.46) translate(-100 -400)"/>
+<use href="#dahlia" width="200" height="420" class="dahlia" transform="translate(150 262) rotate(-8) scale(0.42) translate(-100 -400)"/><use href="#tulip" width="200" height="420" class="tulip" transform="translate(150 262) rotate(22) scale(0.46) translate(-100 -400)"/><use href="#poppy" width="200" height="420" class="poppy" transform="translate(150 262) rotate(-26) scale(0.4) translate(-100 -400)"/><use href="#ranun" width="200" height="420" class="ranun v3" transform="translate(150 262) rotate(8) scale(0.33) translate(-100 -400)"/><use href="#anem" width="200" height="420" class="anem" transform="translate(150 262) rotate(40) scale(0.36) translate(-100 -400)"/><use href="#tulip" width="200" height="420" class="tulip v3" transform="translate(150 262) rotate(-14) scale(0.3) translate(-100 -400)"/>
+<g filter="url(#ps)"><path d="M128 258C120 272 106 284 106 304C106 326 124 334 150 334C176 334 194 326 194 304C194 284 180 272 172 258Z" fill="#6f8f8a"/></g>
+<path d="M120 296C140 304 162 304 182 296L184 308C162 318 140 318 118 308Z" fill="#e9dcc3" opacity=".9"/><path d="M118 280C114 292 112 300 114 314" stroke="#a7c3bd" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"/>
+<ellipse cx="150" cy="258" rx="22" ry="5" fill="#4b6a65"/></svg></div>
+<figcaption>Saturday's window, 7am</figcaption>
+<div class="sticky hand" aria-hidden="true">Fresh in at 5am: dahlias, tulips and the first ranunculus.</div>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="sec about" aria-labelledby="h-about">
+<div class="pop R " style="--s:200px;--ck:0.02;--cy:12%;--r:-78deg;--dl:0.1s;--sd:-0.3s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#tulip" class="tulip v2"/></svg></div>
+<div class="pop L hm" style="--s:190px;--ck:0;--cy:88%;--r:80deg;--dl:0.2s;--sd:-0.6s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#anem" class="anem"/></svg></div>
+<div class="about-grid">
+<figure class="pola l rv">
+<span class="tape tp3" style="" aria-hidden="true"></span>
+<div class="ph"><!-- PHOTO SLOT: replace with client photography -->
+<svg class="scene" viewBox="0 0 300 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a hand-tied bunch of tulips, ranunculus and eucalyptus wrapped in brown paper and string">
+<rect width="300" height="360" fill="#d6dcc6"/><path d="M0 0H120L60 250H0Z" fill="#fff" opacity=".18"/>
+<rect y="268" width="300" height="92" fill="#a97b52"/><path d="M0 298H300M0 328H300" stroke="#926843" stroke-width="1.2" opacity=".7"/>
+<path d="M40 330L150 300L270 336Z" fill="#c9a578" opacity=".0"/><ellipse cx="150" cy="338" rx="58" ry="9" fill="#2b2622" opacity=".22"/>
+<use href="#euc" width="200" height="420" class="euc" transform="translate(150 318) rotate(-30) scale(0.55) translate(-100 -400)"/><use href="#euc" width="200" height="420" class="euc v2" transform="translate(150 318) rotate(28) scale(0.52) translate(-100 -400)"/>
+<use href="#tulip" width="200" height="420" class="tulip" transform="translate(150 318) rotate(-12) scale(0.5) translate(-100 -400)"/><use href="#tulip" width="200" height="420" class="tulip v2" transform="translate(150 318) rotate(13) scale(0.52) translate(-100 -400)"/><use href="#ranun" width="200" height="420" class="ranun" transform="translate(150 318) rotate(-24) scale(0.42) translate(-100 -400)"/><use href="#poppy" width="200" height="420" class="poppy v2" transform="translate(150 318) rotate(22) scale(0.4) translate(-100 -400)"/><use href="#dahlia" width="200" height="420" class="dahlia v2" transform="translate(150 318) rotate(1) scale(0.46) translate(-100 -400)"/>
+<g filter="url(#ps)"><path d="M150 346L92 224C122 214 178 214 208 224Z" fill="#c9a578"/></g>
+<path d="M150 346L92 224L120 218Z" fill="#b48f62" opacity=".55"/><path d="M150 346L208 224L190 219Z" fill="#dcba8c" opacity=".7"/><path d="M118 238L150 344M182 238L150 344" stroke="#a98456" stroke-width="1.2" fill="none" opacity=".6"/>
+<path d="M104 232C130 240 170 240 198 232" stroke="#7f5f3a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M104 232C130 240 170 240 198 232" stroke="#c9a46e" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="3 3"/>
+<g filter="url(#ps)" fill="none" stroke="#7f5f3a" stroke-width="3" stroke-linecap="round"><path d="M150 238C130 226 118 238 140 246M150 238C170 226 182 238 160 246M148 242C140 260 136 270 128 278M152 242C160 260 166 268 174 276"/></g></svg></div>
+<figcaption>tied with string, never plastic</figcaption>
+</figure>
+<div>
+<p class="eyebrow">How we work</p>
+<h2 id="h-about">Tied by hand, wrapped in paper.</h2>
+<div class="scraps">
+<div class="scrap paper rv" style="--rot:-0.8deg;--d:0s"><span class="num" aria-hidden="true">1</span><div><h3>Bought at dawn</h3><p>We choose what looks best at the market that morning, not what is on a standing order.</p></div></div>
+<div class="scrap paper rv" style="--rot:0.9deg;--d:0.08s"><span class="num" aria-hidden="true">2</span><div><h3>Spiral-tied in the hand</h3><p>Every bunch is built in the hand so it stands in your vase without a fuss.</p></div></div>
+<div class="scrap paper rv" style="--rot:-0.5deg;--d:0.16s"><span class="num" aria-hidden="true">3</span><div><h3>Kraft paper and string</h3><p>No cellophane. A little care card goes in every bunch.</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="bunches" aria-labelledby="h-bunch">
+<div class="pop R " style="--s:200px;--ck:0;--cy:8%;--r:-80deg;--dl:0.1s;--sd:-0.3s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#ranun" class="ranun v3"/></svg></div>
+<div class="pop L hm" style="--s:210px;--ck:0.05;--cy:95%;--r:80deg;--dl:0.2s;--sd:-0.6s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#poppy" class="poppy v2"/></svg></div>
+<div class="sec-head rv">
+<div><h2 id="h-bunch">This week's bunches</h2><svg class="sq dr" viewBox="0 0 310 16" preserveAspectRatio="none" aria-hidden="true"><path class="draw" pathLength="1" d="M3 9C24 1 38 15 60 8S96 2 120 9 160 15 184 8 226 3 250 9 290 12 307 7"/></svg></div>
+<p class="hand">tap a card to add it to your order note</p>
+</div>
+<div class="bunch-grid">
+<ul class="cards" aria-label="Bunches this week">
+<li class="idx rv" style="--rot:-1.4deg;--ar:6deg;--d:0s" data-name="Dahlia Dozen" data-price="38">
+<div class="ic"><svg class="art" viewBox="0 0 200 200" aria-hidden="true"><use href="#b-dahlia" class="dahlia"/></svg><h3>Dahlia Dozen</h3><p class="note-t">Coral and burgundy dahlias with a few ranunculus, tied in jute.</p>
+<div class="row"><span class="price">&pound;38</span><button type="button" class="add" aria-label="Add Dahlia Dozen, 38 pounds, to order note">Add to note +</button></div><span class="stamp" aria-hidden="true">in</span></div></li>
+<li class="idx rv" style="--rot:1deg;--ar:-8deg;--d:0.08s" data-name="Market Tulips" data-price="18">
+<div class="ic"><svg class="art" viewBox="0 0 200 200" aria-hidden="true"><use href="#b-tulip" class="tulip" transform="translate(0 -12)"/></svg><h3>Market Tulips</h3><p class="note-t">Twenty tulips in one colour, wrapped in kraft. Simple and generous.</p>
+<div class="row"><span class="price">&pound;18</span><button type="button" class="add" aria-label="Add Market Tulips, 18 pounds, to order note">Add to note +</button></div><span class="stamp" aria-hidden="true">in</span></div></li>
+<li class="idx rv" style="--rot:1.6deg;--ar:10deg;--d:0s" data-name="Poppy &amp; Oats" data-price="24">
+<div class="ic"><svg class="art" viewBox="0 0 200 200" aria-hidden="true"><use href="#b-poppy" class="poppy"/></svg><h3>Poppy &amp; Oats</h3><p class="note-t">Papery poppies with seeded grasses. Short-lived, always worth it.</p>
+<div class="row"><span class="price">&pound;24</span><button type="button" class="add" aria-label="Add Poppy and Oats, 24 pounds, to order note">Add to note +</button></div><span class="stamp" aria-hidden="true">in</span></div></li>
+<li class="idx rv" style="--rot:-0.8deg;--ar:-6deg;--d:0.08s" data-name="Blush Ranunculus" data-price="32">
+<div class="ic"><svg class="art" viewBox="0 0 200 200" aria-hidden="true"><use href="#b-ranun" class="ranun v3"/></svg><h3>Blush Ranunculus</h3><p class="note-t">Layer upon layer of pink petals with soft foliage. Our quiet favourite.</p>
+<div class="row"><span class="price">&pound;32</span><button type="button" class="add" aria-label="Add Blush Ranunculus, 32 pounds, to order note">Add to note +</button></div><span class="stamp" aria-hidden="true">in</span></div></li>
+<li class="idx rv" style="--rot:1.2deg;--ar:8deg;--d:0s" data-name="Sage &amp; Anemone" data-price="22">
+<div class="ic"><svg class="art" viewBox="0 0 200 200" aria-hidden="true"><use href="#euc" class="euc" width="200" height="420" transform="rotate(35 100 100) translate(0 -220)"/><use href="#b-anem" class="anem"/></svg><h3>Sage &amp; Anemone</h3><p class="note-t">White anemones with dark eyes, set against silver-green eucalyptus.</p>
+<div class="row"><span class="price">&pound;22</span><button type="button" class="add" aria-label="Add Sage and Anemone, 22 pounds, to order note">Add to note +</button></div><span class="stamp" aria-hidden="true">in</span></div></li>
+<li class="idx rv" style="--rot:-1.8deg;--ar:-4deg;--d:0.08s" data-name="The Bramble" data-price="28">
+<div class="ic"><svg class="art" viewBox="0 0 200 200" aria-hidden="true"><use href="#euc" class="euc v2" width="200" height="420" transform="rotate(-30 100 100) translate(0 -220)"/><use href="#b-ranun" class="ranun v2" transform="translate(20 20) scale(.8)"/></svg><h3>The Bramble</h3><p class="note-t">Whatever the grower sent: foliage, berries, wild bits and one star bloom.</p>
+<div class="row"><span class="price">&pound;28</span><button type="button" class="add" aria-label="Add The Bramble, 28 pounds, to order note">Add to note +</button></div><span class="stamp" aria-hidden="true">in</span></div></li>
+</ul>
+<aside class="note paper rv" id="order" aria-labelledby="ord-h">
+<span class="tape tp2" style="" aria-hidden="true"></span>
+<h3 id="ord-h">Order note</h3>
+<ul class="lines" id="lines" aria-live="polite"><li class="empty">Nothing written yet. Tap a bunch card.</li></ul>
+<div class="sumr"><span>Bunches</span><output id="sub">&pound;0</output></div>
+<div class="sumr"><span>Delivery</span><output id="fee">&ndash;</output></div>
+<div class="sumr tot"><span>Total</span><output id="total">&pound;0</output></div>
+<label for="day">Delivery day</label>
+<select id="day"><option value="collect">Collect from the shop (free)</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select>
+<label for="name">Your name</label>
+<input id="name" type="text" autocomplete="name" maxlength="60">
+<button type="button" class="btn" id="send">Send order</button>
+<p class="msg" id="msg" role="status"></p>
+</aside>
+</div>
+</section>
+
+<section class="sec" id="weddings" aria-labelledby="h-wed">
+<div class="pop L fr" style="--s:230px;--ck:-0.08;--cy:8%;--r:82deg;--dl:0.1s;--sd:-0.3s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#dahlia" class="dahlia v2"/></svg></div>
+<div class="pop R fr hm" style="--s:210px;--ck:-0.05;--cy:90%;--r:-80deg;--dl:0.2s;--sd:-0.6s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#anem" class="anem v2"/></svg></div>
+<div class="wed-wrap">
+<div class="wed paper rv">
+<span class="tape tp1" style="left:60px;top:-15px;--tr:-3deg" aria-hidden="true"></span><span class="tape tp3" style="right:70px;top:-14px;--tr:4deg" aria-hidden="true"></span>
+<div class="wed-grid">
+<div>
+<p class="eyebrow">Weddings &amp; events</p>
+<h2 id="h-wed">Pressed between the pages, kept forever.</h2>
+<svg class="sq dr" viewBox="0 0 310 16" preserveAspectRatio="none" aria-hidden="true" style="margin:0 0 18px"><path class="draw" pathLength="1" d="M3 9C24 1 38 15 60 8S96 2 120 9 160 15 184 8 226 3 250 9 290 12 307 7"/></svg>
+<p class="lead">From a single bridal bouquet to a barn full of arches, we design on paper first and cut the stems the morning of. Small weddings, big parties, and everything between.</p>
+<ul class="makes"><li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 13C13 4 21 3 22 5C23 8 18 13 13 13C22 13 23 21 21 22C18 23 13 18 13 13C13 22 5 23 4 21C3 18 8 13 13 13C4 13 3 5 5 4C8 3 13 8 13 13Z" fill="#e9a0a8" stroke="#2b2622" stroke-width="1.2"/><circle cx="13" cy="13" r="2.4" fill="#2b2622"/></svg>Bridal bouquets</li><li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 13C13 4 21 3 22 5C23 8 18 13 13 13C22 13 23 21 21 22C18 23 13 18 13 13C13 22 5 23 4 21C3 18 8 13 13 13C4 13 3 5 5 4C8 3 13 8 13 13Z" fill="#e9a0a8" stroke="#2b2622" stroke-width="1.2"/><circle cx="13" cy="13" r="2.4" fill="#2b2622"/></svg>Buttonholes &amp; corsages</li><li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 13C13 4 21 3 22 5C23 8 18 13 13 13C22 13 23 21 21 22C18 23 13 18 13 13C13 22 5 23 4 21C3 18 8 13 13 13C4 13 3 5 5 4C8 3 13 8 13 13Z" fill="#e9a0a8" stroke="#2b2622" stroke-width="1.2"/><circle cx="13" cy="13" r="2.4" fill="#2b2622"/></svg>Ceremony arches</li><li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 13C13 4 21 3 22 5C23 8 18 13 13 13C22 13 23 21 21 22C18 23 13 18 13 13C13 22 5 23 4 21C3 18 8 13 13 13C4 13 3 5 5 4C8 3 13 8 13 13Z" fill="#e9a0a8" stroke="#2b2622" stroke-width="1.2"/><circle cx="13" cy="13" r="2.4" fill="#2b2622"/></svg>Table flowers</li><li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 13C13 4 21 3 22 5C23 8 18 13 13 13C22 13 23 21 21 22C18 23 13 18 13 13C13 22 5 23 4 21C3 18 8 13 13 13C4 13 3 5 5 4C8 3 13 8 13 13Z" fill="#e9a0a8" stroke="#2b2622" stroke-width="1.2"/><circle cx="13" cy="13" r="2.4" fill="#2b2622"/></svg>Aisle &amp; pew ends</li><li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 13C13 4 21 3 22 5C23 8 18 13 13 13C22 13 23 21 21 22C18 23 13 18 13 13C13 22 5 23 4 21C3 18 8 13 13 13C4 13 3 5 5 4C8 3 13 8 13 13Z" fill="#e9a0a8" stroke="#2b2622" stroke-width="1.2"/><circle cx="13" cy="13" r="2.4" fill="#2b2622"/></svg>Venue dressing</li></ul>
+<a class="link" href="mailto:hello@example.com?subject=Wedding%20enquiry">Ask about your date</a>
+<figure class="pola rv">
+<span class="tape tp2" style="" aria-hidden="true"></span>
+<div class="ph"><!-- PHOTO SLOT: replace with client photography -->
+<svg class="scene" viewBox="0 0 300 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a wooden wedding arch covered in dahlias, ranunculus and eucalyptus on a lawn with an aisle runner and fairy lights">
+<rect width="300" height="360" fill="#e4ead9"/><path d="M0 200C50 170 100 190 150 176S260 170 300 190V270H0Z" fill="#a9b99a"/><path d="M0 214C60 196 120 210 180 198S270 196 300 208V270H0Z" fill="#94aa7c"/>
+<rect y="248" width="300" height="112" fill="#8ba376"/><path d="M0 262C60 254 140 268 300 256V360H0Z" fill="#7f9a6a"/>
+<path d="M118 360L182 360L166 252L134 252Z" fill="#f1e8d6"/><path d="M134 252L166 252L170 270L130 270Z" fill="#e6dac3" opacity=".7"/>
+<g stroke="#9b7b55" stroke-width="7" fill="none" stroke-linecap="round" filter="url(#ps)"><path d="M82 262V150"/><path d="M218 262V150"/><path d="M82 150C82 40 218 40 218 150"/></g>
+<path d="M82 122Q150 176 218 122" stroke="#6b5a45" stroke-width="1.2" fill="none"/>
+<g fill="#ffe9a8"><circle cx="100" cy="144" r="3.4"/><circle cx="120" cy="156" r="3.4"/><circle cx="142" cy="162" r="3.4"/><circle cx="164" cy="162" r="3.4"/><circle cx="186" cy="156" r="3.4"/><circle cx="204" cy="144" r="3.4"/></g><g fill="#ffe9a8" opacity=".35"><circle cx="100" cy="144" r="8"/><circle cx="142" cy="162" r="8"/><circle cx="186" cy="156" r="8"/><circle cx="120" cy="156" r="7"/><circle cx="164" cy="162" r="7"/><circle cx="204" cy="144" r="7"/></g>
+<use href="#euc" width="200" height="420" class="euc" transform="translate(82 168) rotate(24) scale(0.36) translate(-100 -400)"/><use href="#euc" width="200" height="420" class="euc v2" transform="translate(218 168) rotate(-24) scale(0.36) translate(-100 -400)"/><use href="#euc" width="200" height="420" class="euc" transform="translate(96 266) rotate(-18) scale(0.3) translate(-100 -400)"/><use href="#euc" width="200" height="420" class="euc v2" transform="translate(206 266) rotate(18) scale(0.3) translate(-100 -400)"/>
+<use href="#b-dahlia" class="dahlia v2" transform="translate(150 74) rotate(0) scale(0.32) translate(-100 -100)"/><use href="#b-ranun" class="ranun" transform="translate(120 90) rotate(0) scale(0.24) translate(-100 -100)"/><use href="#b-poppy" class="poppy" transform="translate(180 90) rotate(0) scale(0.24) translate(-100 -100)"/><use href="#b-anem" class="anem" transform="translate(100 124) rotate(0) scale(0.2) translate(-100 -100)"/><use href="#b-dahlia" class="dahlia" transform="translate(200 122) rotate(0) scale(0.2) translate(-100 -100)"/><use href="#b-ranun" class="ranun v3" transform="translate(82 176) rotate(0) scale(0.24) translate(-100 -100)"/><use href="#b-tulip" class="tulip v3" transform="translate(218 170) rotate(0) scale(0.2) translate(-100 -112)"/>
+<use href="#b-dahlia" class="dahlia" transform="translate(84 246) rotate(0) scale(0.36) translate(-100 -100)"/><use href="#b-ranun" class="ranun v3" transform="translate(58 262) rotate(0) scale(0.27) translate(-100 -100)"/><use href="#b-anem" class="anem" transform="translate(108 262) rotate(0) scale(0.24) translate(-100 -100)"/><use href="#b-tulip" class="tulip v2" transform="translate(64 238) rotate(-12) scale(0.24) translate(-100 -112)"/>
+<use href="#b-dahlia" class="dahlia v3" transform="translate(216 246) rotate(0) scale(0.34) translate(-100 -100)"/><use href="#b-poppy" class="poppy v2" transform="translate(244 262) rotate(0) scale(0.26) translate(-100 -100)"/><use href="#b-ranun" class="ranun v2" transform="translate(192 264) rotate(0) scale(0.24) translate(-100 -100)"/><use href="#b-anem" class="anem v2" transform="translate(236 232) rotate(0) scale(0.2) translate(-100 -100)"/>
+<ellipse cx="150" cy="352" rx="150" ry="6" fill="#2b2622" opacity=".08"/></svg></div>
+<figcaption>the arch, finished at 9am</figcaption>
+</figure>
+</div>
+<div class="tracing rv">
+<span class="tape tp4" style="" aria-hidden="true"></span>
+<h3>From hello to the aisle</h3>
+<ol class="tl"><li class="rv" style="--d:0s"><svg class="mk dr" viewBox="0 0 46 46" aria-hidden="true"><path class="draw" pathLength="1" d="M23 4C35 3 43 12 42 24C41 36 31 43 21 42C9 41 3 32 4 22C5 12 13 5 25 5"/><text x="23" y="30">1</text></svg><span class="ln" aria-hidden="true"></span><div><span class="when">12 months out</span><h4>Hello and a cuppa</h4><p>Pop in or email. We talk colours, venue and the mood you love.</p></div></li><li class="rv" style="--d:0.06s"><svg class="mk dr" viewBox="0 0 46 46" aria-hidden="true"><path class="draw" pathLength="1" d="M23 4C35 3 43 12 42 24C41 36 31 43 21 42C9 41 3 32 4 22C5 12 13 5 25 5"/><text x="23" y="30">2</text></svg><span class="ln" aria-hidden="true"></span><div><span class="when">6 months out</span><h4>Mood board</h4><p>We sketch ideas and send a one-page quote, no jargon.</p></div></li><li class="rv" style="--d:0.12s"><svg class="mk dr" viewBox="0 0 46 46" aria-hidden="true"><path class="draw" pathLength="1" d="M23 4C35 3 43 12 42 24C41 36 31 43 21 42C9 41 3 32 4 22C5 12 13 5 25 5"/><text x="23" y="30">3</text></svg><span class="ln" aria-hidden="true"></span><div><span class="when">6 weeks out</span><h4>A test bunch</h4><p>A sample bouquet to hold, tweak and photograph.</p></div></li><li class="rv" style="--d:0.18s"><svg class="mk dr" viewBox="0 0 46 46" aria-hidden="true"><path class="draw" pathLength="1" d="M23 4C35 3 43 12 42 24C41 36 31 43 21 42C9 41 3 32 4 22C5 12 13 5 25 5"/><text x="23" y="30">4</text></svg><span class="ln" aria-hidden="true"></span><div><span class="when">2 weeks out</span><h4>Final numbers</h4><p>Guest count, timings and addresses locked in.</p></div></li><li class="rv" style="--d:0.24s"><svg class="mk dr" viewBox="0 0 46 46" aria-hidden="true"><path class="draw" pathLength="1" d="M23 4C35 3 43 12 42 24C41 36 31 43 21 42C9 41 3 32 4 22C5 12 13 5 25 5"/><text x="23" y="30">5</text></svg><span class="ln" aria-hidden="true"></span><div><span class="when">Your day</span><h4>Flowers arrive</h4><p>Cut that morning, delivered and set before the photos.</p></div></li></ol>
+<svg class="pressed" style="right:-26px;top:-34px;rotate:18deg" viewBox="0 0 200 200" aria-hidden="true"><use href="#b-ranun" class="ranun v3"/></svg>
+<svg class="pressed" style="left:-30px;bottom:30px;rotate:-14deg;width:96px;height:96px" viewBox="0 0 200 200" aria-hidden="true"><use href="#b-anem" class="anem"/></svg>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="visit" aria-labelledby="h-del">
+<div class="pop L hm" style="--s:200px;--ck:0;--cy:10%;--r:80deg;--dl:0.1s;--sd:-0.3s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#poppy" class="poppy v3"/></svg></div>
+<div class="pop R " style="--s:210px;--ck:0.02;--cy:92%;--r:-78deg;--dl:0.2s;--sd:-0.6s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#tulip" class="tulip v3"/></svg></div>
+<div class="del-grid del">
+<div class="map paper rv">
+<span class="tape tp1" style="left:40%;top:-14px" aria-hidden="true"></span>
+<svg class="m dr" viewBox="0 0 400 290" role="img" aria-label="Hand-drawn sketch map of central Liverpool: the River Mersey, our shop, and a dashed ring marking the L1 to L19 delivery area">
+<rect width="400" height="290" fill="#efe6cf"/>
+<path d="M-10 62C56 86 92 138 150 148S262 132 304 192 358 278 420 268" fill="none" stroke="#b9d0c9" stroke-width="38" stroke-linecap="round"/>
+<path d="M-10 62C56 86 92 138 150 148S262 132 304 192 358 278 420 268" fill="none" stroke="#dbe8e2" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/>
+<g fill="none" stroke="#b79d73" stroke-width="1.6" stroke-dasharray="6 5"><path d="M130 250L330 36"/><path d="M168 30L300 238"/><path d="M96 124C170 112 280 150 372 140"/></g>
+<ellipse cx="236" cy="124" rx="136" ry="96" fill="rgba(233,160,168,.2)" stroke="#8f3a47" stroke-width="2.5" stroke-dasharray="8 6"/>
+<use href="#b-dahlia" class="dahlia" transform="translate(214 98) rotate(0) scale(0.26) translate(-100 -100)"/><use href="#b-ranun" class="ranun v3" transform="translate(288 76) rotate(0) scale(0.14) translate(-100 -100)"/><use href="#b-poppy" class="poppy" transform="translate(292 188) rotate(0) scale(0.14) translate(-100 -100)"/><use href="#b-tulip" class="tulip" transform="translate(168 186) rotate(0) scale(0.14) translate(-100 -112)"/><use href="#b-anem" class="anem" transform="translate(330 118) rotate(0) scale(0.13) translate(-100 -100)"/>
+<g class="mt"><text x="232" y="128">our shop</text><text x="272" y="64">Anfield</text><text x="276" y="212" >Allerton</text><text x="134" y="204">Waterfront</text><text x="30" y="36" style="font-size:19px">L1 &#8211; L19</text><text x="30" y="258" style="fill:#4b6a65">river Mersey</text></g>
+<g transform="translate(58 150)"><path class="draw sg" pathLength="1" d="M0 0C40 -30 90 -40 150 -34"/><path class="draw sg" pathLength="1" d="M134 -48L152 -34L132 -22"/></g>
+</svg>
+</div>
+<div class="rv" style="--d:.1s">
+<p class="eyebrow">Delivery area</p>
+<h2 id="h-del">We bring them to L1 to L19.</h2>
+<p>Hand-delivered across central and south Liverpool, from the waterfront out to Allerton and Anfield.</p>
+<form class="check" id="pcform" novalidate>
+<label for="pc">Pop your postcode in</label>
+<div class="fld"><input id="pc" type="text" inputmode="text" autocomplete="postal-code" maxlength="9" placeholder="L8 5SE"><button type="submit" class="btn alt">Check</button></div>
+<p class="res" id="pcres" role="status"></p>
+</form>
+<ul class="facts"><li>Delivery is &pound;4, free over &pound;40.</li><li>Order by 11am for same-day, Tuesday to Saturday.</li><li>Collection from the shop is always free.</li></ul>
+</div>
+</div>
+</section>
+
+<section class="sec hours" aria-labelledby="h-hrs">
+<div class="tk-wrap rv">
+<span class="tape tp2" style="left:12%;top:-14px;z-index:7" aria-hidden="true"></span>
+<div class="tk">
+<div class="tk-main"><span class="adm">admit one, any day we are open</span>
+<h2 id="h-hrs">Opening hours</h2>
+<dl>
+<div class="hr" data-d="1"><dt><b>Monday</b></dt><dd>Closed (at the market)</dd></div>
+<div class="hr" data-d="2,3,4,5" data-o="8.5" data-c="17.5" data-t="5:30pm"><dt><b>Tuesday to Friday</b></dt><dd>8:30 &ndash; 5:30</dd></div>
+<div class="hr" data-d="6" data-o="8" data-c="16" data-t="4pm"><dt><b>Saturday</b></dt><dd>8:00 &ndash; 4:00</dd></div>
+<div class="hr" data-d="0" data-o="10" data-c="14" data-t="2pm"><dt><b>Sunday</b></dt><dd>10:00 &ndash; 2:00</dd></div>
+</dl>
+<p class="st-line" id="status"></p></div>
+<div class="tk-stub" aria-hidden="true"><span class="serial">No. 0042</span><span class="bars"></span></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="ft paper">
+<div class="pop L " style="--s:190px;--ck:0.1;--cy:40%;--r:84deg;--dl:0.1s;--sd:-0.3s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#euc" class="euc v2"/></svg></div>
+<div class="pop R hm" style="--s:180px;--ck:0.1;--cy:70%;--r:-82deg;--dl:0.3s;--sd:-0.9s" aria-hidden="true"><svg viewBox="0 0 200 420"><use href="#euc" class="euc"/></svg></div>
+<div class="ft-in paper">
+<div><p class="big">Bloom &amp; Bramble</p>
+<address>12 Placeholder Lane, Liverpool L1 0AA<br><a href="tel:+440000000000">+44 0000 000000</a><br><a href="mailto:hello@example.com">hello@example.com</a></address></div>
+<p class="hand" style="font-size:1.3rem;rotate:-3deg">thank you for reading our notebook</p>
+<p class="sample">Sample design: fictional business, placeholder contact details. Built as a portfolio piece.</p>
+</div>
+</footer>
+</div>
+<script>
+(function () {
+  'use strict';
+  var d = document;
+  window.__bb = 1;
+
+  /* scroll reveals: IntersectionObserver only, no pointer events */
+  var els = [].slice.call(d.querySelectorAll('.rv,.pop,.dr'));
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function (e) { e.classList.add('in', 'vis'); });
+  } else {
+    var io = new IntersectionObserver(function (list) {
+      list.forEach(function (en) {
+        var t = en.target;
+        if (en.isIntersecting) {
+          t.classList.add('in', 'vis');
+          if (!t.classList.contains('pop')) io.unobserve(t);
+        } else {
+          t.classList.remove('vis');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -4% 0px' });
+    els.forEach(function (e) { io.observe(e); });
+  }
+
+  /* order note */
+  var money = function (n) { return '£' + n; };
+  var cards = [].slice.call(d.querySelectorAll('.idx'));
+  var items = cards.map(function (c) {
+    return { name: c.getAttribute('data-name'), price: +c.getAttribute('data-price'), qty: 0, el: c };
+  });
+  var $ = function (id) { return d.getElementById(id); };
+  var linesEl = $('lines'), subEl = $('sub'), feeEl = $('fee'), totEl = $('total'),
+      dayEl = $('day'), nameEl = $('name'), msgEl = $('msg'), cntEl = $('cnt');
+
+  function totals() {
+    var sub = 0, n = 0;
+    items.forEach(function (it) { sub += it.qty * it.price; n += it.qty; });
+    var fee = (n && dayEl.value !== 'collect' && sub < 40) ? 4 : 0;
+    return { sub: sub, n: n, fee: fee, total: sub + fee };
+  }
+
+  function render() {
+    var t = totals(), html = '';
+    items.forEach(function (it, i) {
+      if (!it.qty) return;
+      html += '<li><span class="nm">' + it.qty + ' × ' + it.name + '</span><span class="pr">' +
+        money(it.qty * it.price) + '</span>' +
+        '<button type="button" class="mini" data-i="' + i + '" data-a="-1" aria-label="Remove one ' + it.name + '">−</button>' +
+        '<button type="button" class="mini" data-i="' + i + '" data-a="1" aria-label="Add one more ' + it.name + '">+</button></li>';
+    });
+    linesEl.innerHTML = html || '<li class="empty">Nothing written yet. Tap a bunch card.</li>';
+    items.forEach(function (it) {
+      it.el.classList.toggle('sel', it.qty > 0);
+      var s = it.el.querySelector('.stamp');
+      if (s) s.textContent = it.qty > 1 ? 'x' + it.qty : 'in';
+    });
+    subEl.textContent = money(t.sub);
+    feeEl.textContent = t.fee ? money(t.fee) : (t.n && dayEl.value !== 'collect' ? 'Free' : '–');
+    totEl.textContent = money(t.total);
+    cntEl.textContent = t.n;
+  }
+
+  function bump(i, a) {
+    items[i].qty = Math.max(0, Math.min(20, items[i].qty + a));
+    msgEl.textContent = '';
+    render();
+  }
+
+  cards.forEach(function (c, i) {
+    c.addEventListener('click', function () { bump(i, 1); });
+  });
+  linesEl.addEventListener('click', function (e) {
+    var b = e.target.closest('.mini');
+    if (b) bump(+b.getAttribute('data-i'), +b.getAttribute('data-a'));
+  });
+  dayEl.addEventListener('change', render);
+
+  $('send').addEventListener('click', function () {
+    var t = totals(), who = nameEl.value.trim();
+    if (!t.n) { msgEl.textContent = 'Add at least one bunch first.'; return; }
+    if (!who) { msgEl.textContent = 'Pop your name on the note so we know who to ring.'; nameEl.focus(); return; }
+    var lines = ['Hello Bloom & Bramble, I would like to order:', ''];
+    items.forEach(function (it) {
+      if (it.qty) lines.push('- ' + it.qty + ' x ' + it.name + ' (' + money(it.qty * it.price) + ')');
+    });
+    lines.push('', 'Day: ' + dayEl.options[dayEl.selectedIndex].text,
+      'Delivery: ' + (t.fee ? money(t.fee) : 'free / collect'), 'Total: ' + money(t.total), '', 'Name: ' + who);
+    msgEl.textContent = 'Opening your email app with the order written out.';
+    window.location.href = 'mailto:hello@example.com?subject=' + encodeURIComponent('Order for ' + who) +
+      '&body=' + encodeURIComponent(lines.join('\n'));
+  });
+
+  /* postcode check (hard-coded list L1-L19) */
+  var ok = {};
+  for (var n = 1; n <= 19; n++) ok['L' + n] = 1;
+  var pcForm = $('pcform'), pcIn = $('pc'), pcRes = $('pcres');
+  pcForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = pcIn.value.toUpperCase().replace(/\s+/g, ' ').trim();
+    var m = v.match(/^([A-Z]{1,2}\d[A-Z\d]?)(?: ?(\d[A-Z]{2}))?$/);
+    pcRes.className = 'res';
+    if (!m) {
+      pcRes.textContent = 'Hmm, that does not look like a UK postcode. Try something like L8 or L17 4AB.';
+    } else if (ok[m[1]]) {
+      pcRes.className = 'res yes';
+      pcRes.textContent = 'Yes, we deliver to ' + m[1] + '. Order by 11am for same-day.';
+    } else {
+      pcRes.className = 'res no';
+      pcRes.textContent = 'Not on our usual round (' + m[1] + '). Email us, we sometimes make special trips.';
+    }
+  });
+
+  /* opening hours: highlight today + open/closed line */
+  var now = new Date(), dow = now.getDay(), hr = now.getHours() + now.getMinutes() / 60;
+  var open = false, until = '';
+  [].forEach.call(d.querySelectorAll('[data-d]'), function (row) {
+    var days = row.getAttribute('data-d').split(',').map(Number);
+    if (days.indexOf(dow) < 0) return;
+    row.classList.add('today');
+    var o = +row.getAttribute('data-o'), c = +row.getAttribute('data-c');
+    if (o) { open = hr >= o && hr < c; until = row.getAttribute('data-t'); }
+  });
+  var st = $('status');
+  if (st) st.textContent = open ? 'Open now, until ' + until + '.' : (dow === 1 ? 'Closed today, back tomorrow at 8:30.' : 'Closed right now. See today’s hours highlighted above.');
+}());
+
+</script>
+</body>
+</html>
